@@ -72,7 +72,7 @@ Suplemento para o Narrador: **requer o Livro Básico**. Como conduzir crônicas 
 - **Apêndices:** mortais jogáveis, bestiário, *O Fôlego do Duelo*, telas do Narrador e fichas de crônica.
 
 ### Emulador do Narrador
-Para jogar **sem Narrador**, sozinho ou num grupo em que todos são jogadores. **Requer o Livro Básico**; os dois módulos usam também o Guia Rápido e Beirute 1975.
+Para jogar **sem Narrador**: todos na mesa são jogadores. **Requer o Livro Básico**; os dois módulos usam também o Guia Rápido e Beirute 1975.
 
 - **Jogar Sem Narrador:** princípios, como as tarefas do Narrador se dividem na mesa, a Roda, a Guardiã e a Tensão.
 - **Palavras, Complicações e Geradores:** o oráculo e os geradores de cenas, personagens e reviravoltas.

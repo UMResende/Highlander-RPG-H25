@@ -72,7 +72,7 @@ A supplement for the Storyteller: **requires the Core Rulebook**. How to run chr
 - **Appendices:** playable mortals, a bestiary, *The Breath of the Duel*, Storyteller screens and chronicle sheets.
 
 ### Storyteller Emulator
-Play **without a Storyteller**, solo or with a group where everyone is a player. **Requires the Core Rulebook**; the two modules also use the Quickstart and Beirut 1975.
+Play **without a Storyteller**: everyone at the table is a player. **Requires the Core Rulebook**; the two modules also use the Quickstart and Beirut 1975.
 
 - **Playing Without a Storyteller:** principles, how the Storyteller's tasks are shared at the table, the Wheel, the Keeper and the Tension.
 - **Words, Complications and Generators:** the oracle and generators for scenes, characters and twists.
