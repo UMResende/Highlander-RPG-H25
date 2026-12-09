@@ -19,6 +19,7 @@ A fan-made roleplaying game about immortals, swords and the Quickening, running 
 | <img src="assets/sheet-en.jpg" width="90"> | **Character Sheet** v1.6 · 2 pp · ~2 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) |
 | <img src="assets/players-en.jpg" width="90"> | **Player's Handbook** v1.3 · 104 pp (PT: 108 pp) · ~7 MB | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) |
 | <img src="assets/st-en.jpg" width="90"> | **Storyteller's Handbook** v1.3 · 102 pp (PT: 104 pp) · ~4 MB | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) |
+| <img src="assets/beirut-en.jpg" width="90"> | **Beirut 1975: City of the Gathering** v1.0 · 62 pp · ~7 MB<br>+ Beirut character sheet · 2 pp | [Book](pdf/en/Highlander_H25_Beirut_1975_EN_v1.0.pdf?raw=true)<br>[Sheet](pdf/en/Highlander_H25_Beirut_1975_EN_sheet.pdf?raw=true) | [Livro](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_v1.0.pdf?raw=true)<br>[Ficha](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_sheet.pdf?raw=true) |
 
 ## What to expect
 
@@ -68,6 +69,18 @@ A supplement for the Storyteller: **requires the Core Rulebook**. How to run chr
 - **The Oracle of the Gathering:** random tables and generators for scenes, plots and characters.
 - **Arenas & Blood / The Secrets of the Game:** where duels happen, what the rest of the troupe does during a one-on-one fight, and the setting's hidden truths (spoilers for players).
 - **Appendices:** playable mortals, a bestiary, *The Breath of the Duel*, Storyteller screens and chronicle sheets.
+
+### Beirut 1975: City of the Gathering
+A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still the Paris of the Middle East, and for Immortals a rare neutral ground, kept since 1943 by a truce enforced by a Triumvirate of Elders. By December, the city has split along the Green Line, the grand hotels are fortresses, and the truce has collapsed with the state. At least one Immortal is feeding the chaos on purpose.
+
+- **City Districts & Holy Ground:** Hamra, the Corniche, the hotel district, East and West, and where blades must stay sheathed.
+- **The Council of Beirut & Immortal Factions / Militias, Spies & Watchers:** the Elders, the factions, and the mortal war around them.
+- **Dramatis Personae:** ready-to-use Immortals, mortals and Watchers.
+- **Beirut Rules, Merits & 1975 Gear:** the city's Pulse of the Gathering, a month-by-month collapse, period equipment.
+- **Story Hooks & "The Night Before the Bus":** chronicle frameworks and an introductory scenario on the eve of 13 April 1975.
+- **Loresheets** and a dedicated character sheet.
+
+**Content note:** a real city in the opening year of the Lebanese Civil War. Militias, sectarian violence and wartime atrocities are part of the backdrop; calibrate with your table first.
 
 ## Credits
 Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002) and earlier editions. Rewritten in 2026 with Claude Code (Anthropic) under the author's direction; illustrations generated with Google Antigravity under the author's art direction. Full credits and acknowledgements to the many official and fan Highlander games that inspired it are in the book.

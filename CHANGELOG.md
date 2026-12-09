@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12
+- Beirut 1975: City of the Gathering / Beirute 1975: Cidade do Encontro **v1.0** + character sheet (EN/PT).
 - Quickstart: Ailbe's Notebook / Guia Rápido: O Caderno de Ailbe (EN/PT).
 - Player's Handbook / Manual do Jogador **v1.3** (EN/PT).
 - Storyteller's Handbook / Manual do Narrador **v1.3** (EN/PT).

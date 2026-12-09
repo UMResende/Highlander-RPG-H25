@@ -19,6 +19,7 @@ Um RPG feito por fã sobre imortais, espadas e a Quickening, rodando no motor do
 | <img src="assets/sheet-pt.jpg" width="90"> | **Ficha de Personagem** v1.6 · 2 pp · ~2 MB | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) |
 | <img src="assets/players-pt.jpg" width="90"> | **Manual do Jogador** v1.3 · 108 pp (EN: 104 pp) · ~7 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) |
 | <img src="assets/st-pt.jpg" width="90"> | **Manual do Narrador** v1.3 · 104 pp (EN: 102 pp) · ~4 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) |
+| <img src="assets/beirut-pt.jpg" width="90"> | **Beirute 1975: Cidade do Encontro** v1.0 · 62 pp · ~7 MB<br>+ ficha de Beirute · 2 pp | [Livro](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_v1.0.pdf?raw=true)<br>[Ficha](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_sheet.pdf?raw=true) | [Book](pdf/en/Highlander_H25_Beirut_1975_EN_v1.0.pdf?raw=true)<br>[Sheet](pdf/en/Highlander_H25_Beirut_1975_EN_sheet.pdf?raw=true) |
 
 ## O que esperar
 
@@ -68,6 +69,18 @@ Suplemento para o Narrador: **requer o Livro Básico**. Como conduzir crônicas 
 - **O Oráculo do Encontro:** tabelas aleatórias e geradores de cenas, tramas e personagens.
 - **Arenas e Sangue / Os Segredos do Jogo:** onde os duelos acontecem, o que o resto do grupo faz durante um combate um contra um, e as verdades ocultas do cenário (spoilers para jogadores).
 - **Apêndices:** mortais jogáveis, bestiário, *O Fôlego do Duelo*, telas do Narrador e fichas de crônica.
+
+### Beirute 1975: Cidade do Encontro
+Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é a Paris do Oriente Médio e, para os imortais, um raro território neutro, mantido desde 1943 por uma trégua imposta por um Triunvirato de Anciões. Em dezembro, a cidade está partida pela Linha Verde, os grandes hotéis viraram fortalezas e a trégua caiu junto com o Estado. E pelo menos um imortal alimenta o caos de propósito.
+
+- **Distritos e Solo Sagrado:** Hamra, a Corniche, o distrito dos hotéis, Leste e Oeste, e onde as lâminas ficam embainhadas.
+- **O Conselho de Beirute e Facções Imortais / Milícias, Espiões e Observadores:** os Anciões, as facções e a guerra mortal em volta deles.
+- **Dramatis Personae:** imortais, mortais e Observadores prontos para usar.
+- **Regras de Beirute e Equipamento de 1975:** o Pulso do Encontro da cidade, o colapso mês a mês, equipamento de época.
+- **Ganchos e "A Noite Antes do Ônibus":** estruturas de crônica e um cenário introdutório na véspera de 13 de abril de 1975.
+- **Loresheets** e uma ficha de personagem própria.
+
+**Aviso de conteúdo:** uma cidade real no primeiro ano da Guerra Civil Libanesa. Milícias, violência sectária e atrocidades de guerra fazem parte do pano de fundo; calibre com a mesa antes.
 
 ## Créditos
 Escrito por **Uirá M. Resende**, a partir do seu *Highlander 5th Edition Revised* (2002) e edições anteriores. Reescrito em 2026 com o Claude Code (Anthropic) sob a direção do autor; ilustrações geradas com o Google Antigravity sob a direção de arte do autor. Créditos completos e agradecimentos aos vários jogos de Highlander, oficiais e de fãs, que o inspiraram estão no livro.

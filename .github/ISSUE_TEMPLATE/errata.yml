@@ -29,6 +29,7 @@ body:
         - Character Sheet / Ficha de Personagem
         - Player's Handbook / Manual do Jogador
         - Storyteller's Handbook / Manual do Narrador
+        - Beirut 1975 / Beirute 1975
     validations:
       required: true
 
