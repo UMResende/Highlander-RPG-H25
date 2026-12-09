@@ -1,0 +1,43 @@
+# Highlander H25: The Gathering, Chronicles Edition
+
+**English** | [Português](README.pt-BR.md)
+
+*"In the end, there can be only one."*
+
+A fan-made roleplaying game about immortals, swords and the Quickening, running on the **Chronicles of Darkness** (World of Darkness) engine. It marks the 25th anniversary of the author's *Highlander 5th Edition Revised* (2002), a house game played in Brazil at the turn of the millennium, rebuilt from the ground up in 2026.
+
+> **Fan work, free, for personal and non-commercial use.** Not affiliated with, endorsed or licensed by the owners of Highlander, Chronicles of Darkness / World of Darkness, or any other property it draws on. See the legal notice at the front of each book.
+
+## Downloads
+
+| | Book | English | Português |
+|---|---|---|---|
+| <img src="assets/cover-en.jpg" width="90"> | **Core Rulebook** v1.6 · 158 pp (PT: 162 pp) · ~11 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6.pdf?raw=true) |
+| <img src="assets/sheet-en.jpg" width="90"> | **Character Sheet** v1.6 · 2 pp · ~2 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) |
+
+## What to expect
+
+### Core Rulebook
+A complete, self-contained game: you do **not** need any Chronicles of Darkness book to play. Players are immortals who died a violent death and woke up; they hunt and are hunted in the Game, keep the old Rules (no fighting on holy ground, never two against one) and try to stay human across centuries of loss.
+
+- **The Hidden World:** immortals, the Game, the Watchers, the secret history.
+- **Born Again:** step-by-step character creation, age packages and the five Ways of the immortals.
+- **What Holds Us:** Willpower, Humanity, Touchstones, bonds, favours and flashbacks.
+- **Gifts of the Long Life:** Merits, Fighting Styles and the flaws of the long-lived.
+- **Rules of Engagement / Steel:** the d10 dice pool system, Tricks, Complications, and a detailed sword-fighting system.
+- **The Long Road / The Quickening:** experience over the centuries, and what happens when a head falls.
+- **The Storyteller:** running chronicles, plus an appendix (*Other Powers, Other Worlds*) for crossovers.
+
+Opens with a short story (Lisbon, 1755) that works as an introduction to the setting.
+
+**Tone:** dark, melancholic, cinematic. Mature themes (violent death, grief, beheadings).
+**You need:** the book, ten-sided dice (about ten per player), a character sheet, and a Storyteller.
+
+### Character Sheet
+Two-page fillable-by-hand sheet matching the v1.6 rules: identity across eras (origin, first death, teacher, apparent age), attributes, skills with favoured markers, and the immortal-specific traits.
+
+## Credits
+Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002) and earlier editions. Rewritten in 2026 with Claude Code (Anthropic) under the author's direction; illustrations generated with Google Antigravity under the author's art direction. Full credits and acknowledgements to the many official and fan Highlander games that inspired it are in the book.
+
+## Feedback
+Found a typo or a broken rule? Open an [issue](../../issues).
