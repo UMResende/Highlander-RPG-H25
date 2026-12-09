@@ -1,0 +1,84 @@
+name: Errata / Correção
+description: Report a rules error, typo or inconsistency in the PDFs. / Relate erro de regra, digitação ou inconsistência nos PDFs.
+title: "[Errata] "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Highlander H25. One issue per error, please.
+        Obrigado por ajudar a melhorar o Highlander H25. Um issue por erro, por favor.
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / Idioma
+      options:
+        - English
+        - Português (pt-BR)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: book
+    attributes:
+      label: Book / Livro
+      options:
+        - Core Rulebook / Livro Básico
+        - Character Sheet / Ficha de Personagem
+        - Player's Handbook / Manual do Jogador
+        - Storyteller's Handbook / Manual do Narrador
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versão
+      description: Shown in the file name or on the cover. / Aparece no nome do arquivo ou na capa.
+      placeholder: "v1.6"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Page and section / Página e seção
+      placeholder: "p. 42, Quickening"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of error / Tipo de erro
+      options:
+        - Rules / Regra
+        - Typo or grammar / Digitação ou gramática
+        - Translation EN/PT / Tradução EN/PT
+        - Layout or formatting / Diagramação
+        - Other / Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text / Texto atual
+      description: Copy the passage as it appears. / Copie o trecho como está.
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction / Correção sugerida
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / Observações
+      description: Why it is wrong, related rules, game impact. / Por que está errado, regras relacionadas, impacto no jogo.
