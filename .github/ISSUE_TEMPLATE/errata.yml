@@ -24,6 +24,7 @@ body:
     attributes:
       label: Book / Livro
       options:
+        - Quickstart / Guia Rápido
         - Core Rulebook / Livro Básico
         - Character Sheet / Ficha de Personagem
         - Player's Handbook / Manual do Jogador
