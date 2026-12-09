@@ -41,3 +41,6 @@ Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002
 
 ## Feedback
 Found a typo or a broken rule? Open an [issue](../../issues).
+
+## License
+The author's original text, rules and layout are released under [CC BY-NC-SA 4.0](LICENSE): share and adapt freely, with credit, non-commercially, under the same license. This covers only the author's own work. Highlander, Chronicles of Darkness / World of Darkness and the other properties named in the legal notice belong to their owners and are not licensed here.

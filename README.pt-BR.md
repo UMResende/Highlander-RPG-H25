@@ -41,3 +41,6 @@ Escrito por **Uirá M. Resende**, a partir do seu *Highlander 5th Edition Revise
 
 ## Contato
 Achou um erro de digitação ou uma regra quebrada? Abra uma [issue](../../issues).
+
+## Licença
+O texto, as regras e a diagramação originais do autor estão sob [CC BY-NC-SA 4.0](LICENSE): pode compartilhar e adaptar à vontade, com crédito, sem fins comerciais e sob a mesma licença. Isso vale só para o trabalho do autor. Highlander, Chronicles of Darkness / World of Darkness e as demais propriedades citadas no aviso legal pertencem aos seus donos e não estão licenciadas aqui.
