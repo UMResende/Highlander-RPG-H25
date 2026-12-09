@@ -10,10 +10,14 @@ Um RPG feito por fã sobre imortais, espadas e a Quickening, rodando no motor do
 
 ## Downloads
 
+Comece pelo **Livro Básico** e pela **Ficha de Personagem**: é tudo de que você precisa para jogar. Os dois manuais são suplementos opcionais.
+
 | | Livro | Português | English |
 |---|---|---|---|
 | <img src="assets/cover-pt.jpg" width="90"> | **Livro Básico** v1.6 · 162 pp (EN: 158 pp) · ~11 MB | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6.pdf?raw=true) |
 | <img src="assets/sheet-pt.jpg" width="90"> | **Ficha de Personagem** v1.6 · 2 pp · ~2 MB | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) |
+| <img src="assets/players-pt.jpg" width="90"> | **Manual do Jogador** v1.3 · 108 pp (EN: 104 pp) · ~7 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) |
+| <img src="assets/st-pt.jpg" width="90"> | **Manual do Narrador** v1.3 · 104 pp (EN: 102 pp) · ~4 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) |
 
 ## O que esperar
 
@@ -35,6 +39,27 @@ Abre com um conto (Lisboa, 1755) que serve de porta de entrada para o cenário.
 
 ### Ficha de Personagem
 Ficha de duas páginas, para preencher à mão, alinhada às regras v1.6: identidade ao longo das eras (origem, primeira morte, mestre, idade aparente), atributos, perícias com marcação de favorecidas e os traços próprios dos imortais.
+
+### Manual do Jogador
+Suplemento para jogadores: **requer o Livro Básico**. Amplia a criação de personagem e a vida imortal ao longo dos séculos.
+
+- **Nascido para a Lâmina:** novas opções de personagem, incluindo Pré-Imortais, imortais antigos, Observadores mortais e Caçadores.
+- **As Quinze Escolas:** quinze escolas de espada e tradições de luta.
+- **Eras e Cidades do Jogo:** eras históricas jogáveis e as cidades onde o Jogo acontece.
+- **Loresheets do Mundo Imortal:** laços com facções, linhagens e figuras lendárias.
+- **Relicário das Eras:** relíquias, maldições e a pátina da história nas lâminas antigas.
+- **Aço, Sombra e Estratégia:** combate avançado, golpes e projetos de longo prazo.
+- **Portfólio do Jogador e Escudo de Referência:** consulta rápida para a mesa.
+
+### Manual do Narrador
+Suplemento para o Narrador: **requer o Livro Básico**. Como conduzir crônicas em duas linhas do tempo ao mesmo tempo, o presente e os séculos que ficaram para trás.
+
+- **A Arte do Narrador:** Sessão Zero, calibragem da mesa e avisos de conteúdo.
+- **Arquitetura de Crônicas / O Passado Vivo:** crônicas de séculos, vilões que sobrevivem quinhentos anos, flashbacks e como evocar uma era em três detalhes.
+- **O Jogo das Sombras / Sistemas e Permutações:** conspirações, Observadores, pressão forense num mundo de câmeras e subsistemas opcionais.
+- **O Oráculo do Encontro:** tabelas aleatórias e geradores de cenas, tramas e personagens.
+- **Arenas e Sangue / Os Segredos do Jogo:** onde os duelos acontecem, o que o resto do grupo faz durante um combate um contra um, e as verdades ocultas do cenário (spoilers para jogadores).
+- **Apêndices:** mortais jogáveis, bestiário, *O Fôlego do Duelo*, telas do Narrador e fichas de crônica.
 
 ## Créditos
 Escrito por **Uirá M. Resende**, a partir do seu *Highlander 5th Edition Revised* (2002) e edições anteriores. Reescrito em 2026 com o Claude Code (Anthropic) sob a direção do autor; ilustrações geradas com o Google Antigravity sob a direção de arte do autor. Créditos completos e agradecimentos aos vários jogos de Highlander, oficiais e de fãs, que o inspiraram estão no livro.

@@ -10,10 +10,14 @@ A fan-made roleplaying game about immortals, swords and the Quickening, running 
 
 ## Downloads
 
+Start with the **Core Rulebook** and the **Character Sheet**: that is all you need to play. The two handbooks are optional supplements.
+
 | | Book | English | Português |
 |---|---|---|---|
 | <img src="assets/cover-en.jpg" width="90"> | **Core Rulebook** v1.6 · 158 pp (PT: 162 pp) · ~11 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6.pdf?raw=true) |
 | <img src="assets/sheet-en.jpg" width="90"> | **Character Sheet** v1.6 · 2 pp · ~2 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) |
+| <img src="assets/players-en.jpg" width="90"> | **Player's Handbook** v1.3 · 104 pp (PT: 108 pp) · ~7 MB | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) |
+| <img src="assets/st-en.jpg" width="90"> | **Storyteller's Handbook** v1.3 · 102 pp (PT: 104 pp) · ~4 MB | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) |
 
 ## What to expect
 
@@ -35,6 +39,27 @@ Opens with a short story (Lisbon, 1755) that works as an introduction to the set
 
 ### Character Sheet
 Two-page fillable-by-hand sheet matching the v1.6 rules: identity across eras (origin, first death, teacher, apparent age), attributes, skills with favoured markers, and the immortal-specific traits.
+
+### Player's Handbook
+A supplement for players: **requires the Core Rulebook**. Expands character creation and the immortal life across the centuries.
+
+- **Born to the Blade:** new character options, including Pre-Immortals, ancient immortals, mortal Watchers and Hunters.
+- **The Fifteen Schools:** fifteen sword schools and fighting traditions.
+- **Eras and Cities of the Game:** playable historical eras and the cities where the Game is fought.
+- **Loresheets of the Immortal World:** ties to factions, lineages and legendary figures.
+- **Reliquary of the Ages:** relics, curses and the patina of history on old blades.
+- **Steel, Shadow, and Strategy:** advanced combat, heists and long-term projects.
+- **Player's Portfolio & Reference Screen:** quick reference for the table.
+
+### Storyteller's Handbook
+A supplement for the Storyteller: **requires the Core Rulebook**. How to run chronicles on two timelines at once, the present and the centuries behind it.
+
+- **The Art of the Storyteller:** Session Zero, table calibration and content notes.
+- **Chronicle Architecture / The Living Past:** building centuries-long chronicles, villains who survive five hundred years, flashbacks, and evoking an era in three details.
+- **The Game of Shadows / Systems & Permutations:** conspiracies, Watchers, forensic pressure in a world of cameras, and optional subsystems.
+- **The Oracle of the Gathering:** random tables and generators for scenes, plots and characters.
+- **Arenas & Blood / The Secrets of the Game:** where duels happen, what the rest of the troupe does during a one-on-one fight, and the setting's hidden truths (spoilers for players).
+- **Appendices:** playable mortals, a bestiary, *The Breath of the Duel*, Storyteller screens and chronicle sheets.
 
 ## Credits
 Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002) and earlier editions. Rewritten in 2026 with Claude Code (Anthropic) under the author's direction; illustrations generated with Google Antigravity under the author's art direction. Full credits and acknowledgements to the many official and fan Highlander games that inspired it are in the book.
