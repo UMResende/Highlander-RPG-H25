@@ -10,16 +10,24 @@ Um RPG feito por fã sobre imortais, espadas e a Quickening, rodando no motor do
 
 ## Downloads
 
-Comece pelo **Livro Básico** e pela **Ficha de Personagem**: é tudo de que você precisa para jogar. Os dois manuais são suplementos opcionais.
+**Primeira vez?** Comece pelo **Guia Rápido**: regras básicas, uma aventura de duas sessões e cinco personagens prontos, sem precisar de nenhum outro livro. Para campanhas completas, o **Livro Básico** e a **Ficha de Personagem** bastam; os dois manuais são suplementos opcionais.
 
 | | Livro | Português | English |
 |---|---|---|---|
+| <img src="assets/quick-pt.jpg" width="90"> | **Guia Rápido: O Caderno de Ailbe** · 32 pp · ~4 MB | [PDF](pdf/pt-BR/Highlander_H25_Quickstart_O_Caderno_de_Ailbe_PT.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Quickstart_Ailbes_Notebook_EN.pdf?raw=true) |
 | <img src="assets/cover-pt.jpg" width="90"> | **Livro Básico** v1.6 · 162 pp (EN: 158 pp) · ~11 MB | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6.pdf?raw=true) |
 | <img src="assets/sheet-pt.jpg" width="90"> | **Ficha de Personagem** v1.6 · 2 pp · ~2 MB | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) |
 | <img src="assets/players-pt.jpg" width="90"> | **Manual do Jogador** v1.3 · 108 pp (EN: 104 pp) · ~7 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) |
 | <img src="assets/st-pt.jpg" width="90"> | **Manual do Narrador** v1.3 · 104 pp (EN: 102 pp) · ~4 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) |
 
 ## O que esperar
+
+### Guia Rápido: O Caderno de Ailbe
+A melhor porta de entrada. **Autossuficiente:** ninguém cria personagem e ninguém precisa do Livro Básico.
+
+- **Parte I, Regras básicas:** as Regras do Jogo, a parada de d10, Força de Vontade, dados de Quickening e Proficiências, combate, duelos, a Amarração e o golpe de misericórdia, o Arrebatamento e a Humanidade, mais uma referência rápida.
+- **Parte II, a aventura:** duas sessões em Lisboa, na trilha do caderno de Ailbe: um convite, um teste, três pistas, um flashback, uma Observadora e um desafio final. Inclui quatro mapas táticos e personagens do Narrador.
+- **Parte III, personagens prontos:** Rosa Soares, Mateo Ibarra, Clara Leong Xavier, Kenji Moreira e Beatriz Lobo.
 
 ### Livro Básico
 Jogo completo e autossuficiente: você **não** precisa de nenhum livro de Chronicles of Darkness para jogar. Os jogadores são imortais que morreram de forma violenta e acordaram; caçam e são caçados no Jogo, respeitam as velhas Regras (nada de luta em solo sagrado, nunca dois contra um) e tentam continuar humanos ao longo de séculos de perdas.

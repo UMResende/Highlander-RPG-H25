@@ -10,16 +10,24 @@ A fan-made roleplaying game about immortals, swords and the Quickening, running 
 
 ## Downloads
 
-Start with the **Core Rulebook** and the **Character Sheet**: that is all you need to play. The two handbooks are optional supplements.
+**New to the game?** Start with the **Quickstart**: basic rules, a two-session adventure and five ready-to-play characters, no other book needed. For full campaigns, the **Core Rulebook** and the **Character Sheet** are all you need; the two handbooks are optional supplements.
 
 | | Book | English | Português |
 |---|---|---|---|
+| <img src="assets/quick-en.jpg" width="90"> | **Quickstart: Ailbe's Notebook** · 32 pp · ~4 MB | [PDF](pdf/en/Highlander_H25_Quickstart_Ailbes_Notebook_EN.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Quickstart_O_Caderno_de_Ailbe_PT.pdf?raw=true) |
 | <img src="assets/cover-en.jpg" width="90"> | **Core Rulebook** v1.6 · 158 pp (PT: 162 pp) · ~11 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6.pdf?raw=true) |
 | <img src="assets/sheet-en.jpg" width="90"> | **Character Sheet** v1.6 · 2 pp · ~2 MB | [PDF](pdf/en/Highlander_H25_The_Gathering_Chronicles_Edition_WoD_v1.6_Character_Sheet.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_O_Guerreiro_Imortal_Edicao_de_Cronicas_WoD_v1.6_Ficha_de_Personagem.pdf?raw=true) |
 | <img src="assets/players-en.jpg" width="90"> | **Player's Handbook** v1.3 · 104 pp (PT: 108 pp) · ~7 MB | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) |
 | <img src="assets/st-en.jpg" width="90"> | **Storyteller's Handbook** v1.3 · 102 pp (PT: 104 pp) · ~4 MB | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) |
 
 ## What to expect
+
+### Quickstart: Ailbe's Notebook
+The best way in. **Self-contained:** nobody builds a character and nobody needs the Core Rulebook.
+
+- **Part I, Basic Rules:** the Rules of the Game, the d10 dice pool, Willpower, Quickening dice and Proficiencies, combat, formal duels, the Bind and the coup de grâce, the Rapture and Humanity, plus a quick reference.
+- **Part II, the adventure:** two sessions in Lisbon, following the trail of Ailbe's notebook: an invitation, a test, three leads, a flashback, a Watcher and a final challenge. Four tactical maps and Storyteller characters included.
+- **Part III, pre-generated characters:** Rosa Soares, Mateo Ibarra, Clara Leong Xavier, Kenji Moreira and Beatriz Lobo.
 
 ### Core Rulebook
 A complete, self-contained game: you do **not** need any Chronicles of Darkness book to play. Players are immortals who died a violent death and woke up; they hunt and are hunted in the Game, keep the old Rules (no fighting on holy ground, never two against one) and try to stay human across centuries of loss.
