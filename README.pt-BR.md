@@ -22,9 +22,9 @@ Jogo completo e autossuficiente: você **não** precisa de nenhum livro de Chron
 
 - **O Mundo Oculto:** os imortais, o Jogo, os Observadores, a história secreta.
 - **Nascido de Novo:** criação de personagem passo a passo, pacotes de idade e os cinco Caminhos dos imortais.
-- **O que nos Sustenta:** Força de Vontade, Humanidade, Pilares, vínculos, favores e flashbacks.
-- **Dádivas da Vida Longa:** Méritos, Estilos de Luta e as falhas de quem vive demais.
-- **Regras do Confronto / Aço:** sistema de parada de d10, Truques, Complicações e um sistema detalhado de esgrima.
+- **O que nos Sustenta:** Força de Vontade, Humanidade, Pedras de Toque, vínculos, favores e flashbacks.
+- **Dádivas da Vida Longa:** Méritos, Estilos de Luta e os defeitos de quem vive muito.
+- **Regras do Confronto / Aço:** sistema de parada de d10, Truques, Complicações e os oito Estilos de espada e o golpe final.
 - **A Longa Estrada / A Quickening:** experiência ao longo dos séculos e o que acontece quando uma cabeça cai.
 - **O Narrador:** como conduzir crônicas, mais um apêndice (*Outros Poderes, Outros Mundos*) para crossovers.
 

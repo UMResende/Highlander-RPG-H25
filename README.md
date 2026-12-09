@@ -24,7 +24,7 @@ A complete, self-contained game: you do **not** need any Chronicles of Darkness 
 - **Born Again:** step-by-step character creation, age packages and the five Ways of the immortals.
 - **What Holds Us:** Willpower, Humanity, Touchstones, bonds, favours and flashbacks.
 - **Gifts of the Long Life:** Merits, Fighting Styles and the flaws of the long-lived.
-- **Rules of Engagement / Steel:** the d10 dice pool system, Tricks, Complications, and a detailed sword-fighting system.
+- **Rules of Engagement / Steel:** the d10 dice pool system, Tricks, Complications, and the eight sword Styles and the final blow.
 - **The Long Road / The Quickening:** experience over the centuries, and what happens when a head falls.
 - **The Storyteller:** running chronicles, plus an appendix (*Other Powers, Other Worlds*) for crossovers.
 
