@@ -10,7 +10,7 @@ Um RPG feito por fã sobre imortais, espadas e a Quickening, rodando no motor do
 
 ## Downloads
 
-**Primeira vez?** Comece pelo **Guia Rápido**: regras básicas, uma aventura de duas sessões e cinco personagens prontos, sem precisar de nenhum outro livro. Para campanhas completas, o **Livro Básico** e a **Ficha de Personagem** bastam; os dois manuais são suplementos opcionais.
+**Primeira vez?** Comece pelo **Guia Rápido**: regras básicas, uma aventura de duas sessões e cinco personagens prontos, sem precisar de nenhum outro livro. Para campanhas completas, o **Livro Básico** e a **Ficha de Personagem** bastam; os demais livros são suplementos opcionais.
 
 | | Livro | Português | English |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Jogo completo e autossuficiente: você **não** precisa de nenhum livro de Chron
 Abre com um conto (Lisboa, 1755) que serve de porta de entrada para o cenário.
 
 **Tom:** sombrio, melancólico, cinematográfico. Temas adultos (morte violenta, luto, decapitações).
-**Você precisa de:** o livro, dados de dez faces (uns dez por jogador), uma ficha e um Narrador.
+**Você precisa de:** o livro, dados de dez faces (uns dez por jogador), uma ficha e um Narrador (ou o Emulador do Narrador).
 
 ### Ficha de Personagem
 Ficha de duas páginas, para preencher à mão, alinhada às regras v1.6: identidade ao longo das eras (origem, primeira morte, mestre, idade aparente), atributos, perícias com marcação de favorecidas e os traços próprios dos imortais.
@@ -71,16 +71,6 @@ Suplemento para o Narrador: **requer o Livro Básico**. Como conduzir crônicas 
 - **Arenas e Sangue / Os Segredos do Jogo:** onde os duelos acontecem, o que o resto do grupo faz durante um combate um contra um, e as verdades ocultas do cenário (spoilers para jogadores).
 - **Apêndices:** mortais jogáveis, bestiário, *O Fôlego do Duelo*, telas do Narrador e fichas de crônica.
 
-### Emulador do Narrador
-Para jogar **sem Narrador**: todos na mesa são jogadores. **Requer o Livro Básico**; os dois módulos usam também o Guia Rápido e Beirute 1975.
-
-- **Jogar Sem Narrador:** princípios, como as tarefas do Narrador se dividem na mesa, a Roda, a Guardiã e a Tensão.
-- **Palavras, Complicações e Geradores:** o oráculo e os geradores de cenas, personagens e reviravoltas.
-- **O Oponente:** uma IA tática que joga o antagonista nos duelos, para ninguém ter de lutar contra um amigo.
-- **Aventuras sem Narrador:** o método dos envelopes lacrados, em que os segredos só se abrem quando o gatilho é cumprido.
-- **Módulo I, O Caderno de Ailbe / Módulo II, Beirute 1975:** as duas aventuras convertidas para jogo sem Narrador.
-- **Apêndice, O Emulador no Roll20:** instalação e uso do script Mod que faz o trabalho da Guardiã (exige Roll20 Pro para quem cria o jogo). Scripts em [`roll20/`](roll20/).
-
 ### Beirute 1975: Cidade do Encontro
 Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é a Paris do Oriente Médio e, para os imortais, um raro território neutro, mantido desde 1943 por uma trégua imposta por um Triunvirato de Anciões. Em dezembro, a cidade está partida pela Linha Verde, os grandes hotéis viraram fortalezas e a trégua caiu junto com o Estado. E pelo menos um imortal alimenta o caos de propósito.
 
@@ -93,6 +83,16 @@ Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é
 
 **Aviso de conteúdo:** uma cidade real no primeiro ano da Guerra Civil Libanesa. Milícias, violência sectária e atrocidades de guerra fazem parte do pano de fundo; calibre com a mesa antes.
 
+### Emulador do Narrador
+Para jogar **sem Narrador**: todos na mesa são jogadores. **Requer o Livro Básico**; os dois módulos usam também o Guia Rápido e Beirute 1975.
+
+- **Jogar Sem Narrador:** princípios, como as tarefas do Narrador se dividem na mesa, a Roda, a Guardiã e a Tensão.
+- **Palavras, Complicações e Geradores:** o oráculo e os geradores de cenas, personagens e reviravoltas.
+- **O Oponente:** uma IA tática que joga o antagonista nos duelos, para ninguém ter de lutar contra um amigo.
+- **Aventuras sem Narrador:** o método dos envelopes lacrados, em que os segredos só se abrem quando o gatilho é cumprido.
+- **Módulo I, O Caderno de Ailbe / Módulo II, Beirute 1975:** as duas aventuras convertidas para jogo sem Narrador.
+- **Apêndice, O Emulador no Roll20:** instalação e uso do script Mod que faz o trabalho da Guardiã (exige Roll20 Pro para quem cria o jogo). Scripts em [`roll20/`](roll20/).
+
 ## Roll20
 Tudo para jogar no Roll20 (ficha própria, Mod scripts, mapas, pistas e tokens), com Narrador ou sem Narrador pelo Emulador, está em [`roll20/`](roll20/). Exige Roll20 Pro para quem cria o jogo.
 
@@ -100,7 +100,7 @@ Tudo para jogar no Roll20 (ficha própria, Mod scripts, mapas, pistas e tokens),
 Escrito por **Uirá M. Resende**, a partir do seu *Highlander 5th Edition Revised* (2002) e edições anteriores. Reescrito em 2026 com o Claude Code (Anthropic) sob a direção do autor; ilustrações geradas com o Google Antigravity sob a direção de arte do autor. Créditos completos e agradecimentos aos vários jogos de Highlander, oficiais e de fãs, que o inspiraram estão no livro.
 
 ## Contato
-Achou um erro de digitação ou uma regra quebrada? Abra uma [issue](../../issues).
+Achou um erro de digitação ou uma regra quebrada? Abra uma [issue](https://github.com/UMResende/Highlander-RPG-H25/issues).
 
 ## Licença
 O texto, as regras e a diagramação originais do autor estão sob [CC BY-NC-SA 4.0](LICENSE): pode compartilhar e adaptar à vontade, com crédito, sem fins comerciais e sob a mesma licença. Isso vale só para o trabalho do autor. Highlander, Chronicles of Darkness / World of Darkness e as demais propriedades citadas no aviso legal pertencem aos seus donos e não estão licenciadas aqui.

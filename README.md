@@ -10,7 +10,7 @@ A fan-made roleplaying game about immortals, swords and the Quickening, running 
 
 ## Downloads
 
-**New to the game?** Start with the **Quickstart**: basic rules, a two-session adventure and five ready-to-play characters, no other book needed. For full campaigns, the **Core Rulebook** and the **Character Sheet** are all you need; the two handbooks are optional supplements.
+**New to the game?** Start with the **Quickstart**: basic rules, a two-session adventure and five ready-to-play characters, no other book needed. For full campaigns, the **Core Rulebook** and the **Character Sheet** are all you need; everything else is an optional supplement.
 
 | | Book | English | Português |
 |---|---|---|---|
@@ -45,7 +45,7 @@ A complete, self-contained game: you do **not** need any Chronicles of Darkness 
 Opens with a short story (Lisbon, 1755) that works as an introduction to the setting.
 
 **Tone:** dark, melancholic, cinematic. Mature themes (violent death, grief, beheadings).
-**You need:** the book, ten-sided dice (about ten per player), a character sheet, and a Storyteller.
+**You need:** the book, ten-sided dice (about ten per player), a character sheet, and a Storyteller (or the Storyteller Emulator).
 
 ### Character Sheet
 Two-page fillable-by-hand sheet matching the v1.6 rules: identity across eras (origin, first death, teacher, apparent age), attributes, skills with favoured markers, and the immortal-specific traits.
@@ -71,16 +71,6 @@ A supplement for the Storyteller: **requires the Core Rulebook**. How to run chr
 - **Arenas & Blood / The Secrets of the Game:** where duels happen, what the rest of the troupe does during a one-on-one fight, and the setting's hidden truths (spoilers for players).
 - **Appendices:** playable mortals, a bestiary, *The Breath of the Duel*, Storyteller screens and chronicle sheets.
 
-### Storyteller Emulator
-Play **without a Storyteller**: everyone at the table is a player. **Requires the Core Rulebook**; the two modules also use the Quickstart and Beirut 1975.
-
-- **Playing Without a Storyteller:** principles, how the Storyteller's tasks are shared at the table, the Wheel, the Keeper and the Tension.
-- **Words, Complications and Generators:** the oracle and generators for scenes, characters and twists.
-- **The Opponent:** a tactical AI that plays the antagonist in duels, so nobody has to fight a friend.
-- **Adventures Without a Storyteller:** the sealed-envelope method, where secrets open only when their trigger is met.
-- **Module I, Ailbe's Notebook / Module II, Beirut 1975:** the two adventures converted for Storyteller-less play.
-- **Appendix, the Emulator in Roll20:** installing and using the Mod script that does the Keeper's work (requires Roll20 Pro for the game creator; commands in Portuguese). Scripts in [`roll20/`](roll20/).
-
 ### Beirut 1975: City of the Gathering
 A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still the Paris of the Middle East, and for Immortals a rare neutral ground, kept since 1943 by a truce enforced by a Triumvirate of Elders. By December, the city has split along the Green Line, the grand hotels are fortresses, and the truce has collapsed with the state. At least one Immortal is feeding the chaos on purpose.
 
@@ -93,6 +83,16 @@ A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still
 
 **Content note:** a real city in the opening year of the Lebanese Civil War. Militias, sectarian violence and wartime atrocities are part of the backdrop; calibrate with your table first.
 
+### Storyteller Emulator
+Play **without a Storyteller**: everyone at the table is a player. **Requires the Core Rulebook**; the two modules also use the Quickstart and Beirut 1975.
+
+- **Playing Without a Storyteller:** principles, how the Storyteller's tasks are shared at the table, the Wheel, the Keeper and the Tension.
+- **Words, Complications and Generators:** the oracle and generators for scenes, characters and twists.
+- **The Opponent:** a tactical AI that plays the antagonist in duels, so nobody has to fight a friend.
+- **Adventures Without a Storyteller:** the sealed-envelope method, where secrets open only when their trigger is met.
+- **Module I, Ailbe's Notebook / Module II, Beirut 1975:** the two adventures converted for Storyteller-less play.
+- **Appendix, the Emulator in Roll20:** installing and using the Mod script that does the Keeper's work (requires Roll20 Pro for the game creator; commands in Portuguese). Scripts in [`roll20/`](roll20/).
+
 ## Roll20
 Everything to play on Roll20 (custom character sheet, Mod scripts, maps, handouts and tokens), with a Storyteller or without one through the Storyteller Emulator, is in [`roll20/`](roll20/). Requires Roll20 Pro for the game creator; sheet and scripts are in Portuguese.
 
@@ -100,7 +100,7 @@ Everything to play on Roll20 (custom character sheet, Mod scripts, maps, handout
 Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002) and earlier editions. Rewritten in 2026 with Claude Code (Anthropic) under the author's direction; illustrations generated with Google Antigravity under the author's art direction. Full credits and acknowledgements to the many official and fan Highlander games that inspired it are in the book.
 
 ## Feedback
-Found a typo or a broken rule? Open an [issue](../../issues).
+Found a typo or a broken rule? Open an [issue](https://github.com/UMResende/Highlander-RPG-H25/issues).
 
 ## License
 The author's original text, rules and layout are released under [CC BY-NC-SA 4.0](LICENSE): share and adapt freely, with credit, non-commercially, under the same license. This covers only the author's own work. Highlander, Chronicles of Darkness / World of Darkness and the other properties named in the legal notice belong to their owners and are not licensed here.

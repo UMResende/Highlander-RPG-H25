@@ -34,4 +34,4 @@ Os sete scripts foram carregados juntos num teste fora do Roll20: usam nomes, co
 | Ficha e scripts 1 a 5 | H25 v1.6 | Livro Básico, Guia Rápido e Beirute 1975 |
 | Scripts 6 e 7 | Emulador 1.0 | Emulador do Narrador v1.1 |
 
-O emulador ainda não foi conferido dentro do Roll20 em alguns pontos de interface: veja o fim de [`emulador/LEIAME.md`](emulador/LEIAME.md). Problemas: abra uma [issue](../../../issues).
+O emulador ainda não foi conferido dentro do Roll20 em alguns pontos de interface: veja o fim de [`emulador/LEIAME.md`](emulador/LEIAME.md). Problemas: abra uma [issue](https://github.com/UMResende/Highlander-RPG-H25/issues).
