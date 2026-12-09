@@ -30,6 +30,7 @@ body:
         - Player's Handbook / Manual do Jogador
         - Storyteller's Handbook / Manual do Narrador
         - Beirut 1975 / Beirute 1975
+        - Storyteller Emulator / Emulador do Narrador
     validations:
       required: true
 

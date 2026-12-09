@@ -20,6 +20,7 @@ A fan-made roleplaying game about immortals, swords and the Quickening, running 
 | <img src="assets/players-en.jpg" width="90"> | **Player's Handbook** v1.3 · 104 pp (PT: 108 pp) · ~7 MB | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) |
 | <img src="assets/st-en.jpg" width="90"> | **Storyteller's Handbook** v1.3 · 102 pp (PT: 104 pp) · ~4 MB | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) |
 | <img src="assets/beirut-en.jpg" width="90"> | **Beirut 1975: City of the Gathering** v1.0 · 62 pp · ~7 MB<br>+ Beirut character sheet · 2 pp | [Book](pdf/en/Highlander_H25_Beirut_1975_EN_v1.0.pdf?raw=true)<br>[Sheet](pdf/en/Highlander_H25_Beirut_1975_EN_sheet.pdf?raw=true) | [Livro](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_v1.0.pdf?raw=true)<br>[Ficha](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_sheet.pdf?raw=true) |
+| <img src="assets/emu-en.jpg" width="90"> | **Storyteller Emulator** v1.1 · 74 pp · ~3 MB | [PDF](pdf/en/Highlander_H25_Storyteller_Emulator_EN_v1.1.pdf?raw=true) | [PDF](pdf/pt-BR/Highlander_H25_Emulador_do_Narrador_PT_v1.1.pdf?raw=true) |
 
 ## What to expect
 
@@ -69,6 +70,16 @@ A supplement for the Storyteller: **requires the Core Rulebook**. How to run chr
 - **The Oracle of the Gathering:** random tables and generators for scenes, plots and characters.
 - **Arenas & Blood / The Secrets of the Game:** where duels happen, what the rest of the troupe does during a one-on-one fight, and the setting's hidden truths (spoilers for players).
 - **Appendices:** playable mortals, a bestiary, *The Breath of the Duel*, Storyteller screens and chronicle sheets.
+
+### Storyteller Emulator
+Play **without a Storyteller**, solo or with a group where everyone is a player. **Requires the Core Rulebook**; the two modules also use the Quickstart and Beirut 1975.
+
+- **Playing Without a Storyteller:** principles, how the Storyteller's tasks are shared at the table, the Wheel, the Keeper and the Tension.
+- **Words, Complications and Generators:** the oracle and generators for scenes, characters and twists.
+- **The Opponent:** a tactical AI that plays the antagonist in duels, so nobody has to fight a friend.
+- **Adventures Without a Storyteller:** the sealed-envelope method, where secrets open only when their trigger is met.
+- **Module I, Ailbe's Notebook / Module II, Beirut 1975:** the two adventures converted for Storyteller-less play.
+- **Appendix, the Emulator in Roll20:** installing and using the Mod script that does the Keeper's work (requires Roll20 Pro for the game creator; commands in Portuguese).
 
 ### Beirut 1975: City of the Gathering
 A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still the Paris of the Middle East, and for Immortals a rare neutral ground, kept since 1943 by a truce enforced by a Triumvirate of Elders. By December, the city has split along the Green Line, the grand hotels are fortresses, and the truce has collapsed with the state. At least one Immortal is feeding the chaos on purpose.

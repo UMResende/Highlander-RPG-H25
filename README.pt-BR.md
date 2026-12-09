@@ -20,6 +20,7 @@ Um RPG feito por fã sobre imortais, espadas e a Quickening, rodando no motor do
 | <img src="assets/players-pt.jpg" width="90"> | **Manual do Jogador** v1.3 · 108 pp (EN: 104 pp) · ~7 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Jogador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Players_Handbook_EN_v1.3.pdf?raw=true) |
 | <img src="assets/st-pt.jpg" width="90"> | **Manual do Narrador** v1.3 · 104 pp (EN: 102 pp) · ~4 MB | [PDF](pdf/pt-BR/Highlander_H25_Manual_do_Narrador_PT_v1.3.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Storytellers_Handbook_EN_v1.3.pdf?raw=true) |
 | <img src="assets/beirut-pt.jpg" width="90"> | **Beirute 1975: Cidade do Encontro** v1.0 · 62 pp · ~7 MB<br>+ ficha de Beirute · 2 pp | [Livro](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_v1.0.pdf?raw=true)<br>[Ficha](pdf/pt-BR/Highlander_H25_Beirut_1975_PT_sheet.pdf?raw=true) | [Book](pdf/en/Highlander_H25_Beirut_1975_EN_v1.0.pdf?raw=true)<br>[Sheet](pdf/en/Highlander_H25_Beirut_1975_EN_sheet.pdf?raw=true) |
+| <img src="assets/emu-pt.jpg" width="90"> | **Emulador do Narrador** v1.1 · 74 pp · ~3 MB | [PDF](pdf/pt-BR/Highlander_H25_Emulador_do_Narrador_PT_v1.1.pdf?raw=true) | [PDF](pdf/en/Highlander_H25_Storyteller_Emulator_EN_v1.1.pdf?raw=true) |
 
 ## O que esperar
 
@@ -69,6 +70,16 @@ Suplemento para o Narrador: **requer o Livro Básico**. Como conduzir crônicas 
 - **O Oráculo do Encontro:** tabelas aleatórias e geradores de cenas, tramas e personagens.
 - **Arenas e Sangue / Os Segredos do Jogo:** onde os duelos acontecem, o que o resto do grupo faz durante um combate um contra um, e as verdades ocultas do cenário (spoilers para jogadores).
 - **Apêndices:** mortais jogáveis, bestiário, *O Fôlego do Duelo*, telas do Narrador e fichas de crônica.
+
+### Emulador do Narrador
+Para jogar **sem Narrador**, sozinho ou num grupo em que todos são jogadores. **Requer o Livro Básico**; os dois módulos usam também o Guia Rápido e Beirute 1975.
+
+- **Jogar Sem Narrador:** princípios, como as tarefas do Narrador se dividem na mesa, a Roda, a Guardiã e a Tensão.
+- **Palavras, Complicações e Geradores:** o oráculo e os geradores de cenas, personagens e reviravoltas.
+- **O Oponente:** uma IA tática que joga o antagonista nos duelos, para ninguém ter de lutar contra um amigo.
+- **Aventuras sem Narrador:** o método dos envelopes lacrados, em que os segredos só se abrem quando o gatilho é cumprido.
+- **Módulo I, O Caderno de Ailbe / Módulo II, Beirute 1975:** as duas aventuras convertidas para jogo sem Narrador.
+- **Apêndice, O Emulador no Roll20:** instalação e uso do script Mod que faz o trabalho da Guardiã (exige Roll20 Pro para quem cria o jogo).
 
 ### Beirute 1975: Cidade do Encontro
 Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é a Paris do Oriente Médio e, para os imortais, um raro território neutro, mantido desde 1943 por uma trégua imposta por um Triunvirato de Anciões. Em dezembro, a cidade está partida pela Linha Verde, os grandes hotéis viraram fortalezas e a trégua caiu junto com o Estado. E pelo menos um imortal alimenta o caos de propósito.
