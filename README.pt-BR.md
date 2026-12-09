@@ -79,7 +79,7 @@ Para jogar **sem Narrador**: todos na mesa são jogadores. **Requer o Livro Bás
 - **O Oponente:** uma IA tática que joga o antagonista nos duelos, para ninguém ter de lutar contra um amigo.
 - **Aventuras sem Narrador:** o método dos envelopes lacrados, em que os segredos só se abrem quando o gatilho é cumprido.
 - **Módulo I, O Caderno de Ailbe / Módulo II, Beirute 1975:** as duas aventuras convertidas para jogo sem Narrador.
-- **Apêndice, O Emulador no Roll20:** instalação e uso do script Mod que faz o trabalho da Guardiã (exige Roll20 Pro para quem cria o jogo).
+- **Apêndice, O Emulador no Roll20:** instalação e uso do script Mod que faz o trabalho da Guardiã (exige Roll20 Pro para quem cria o jogo). Scripts em [`roll20/`](roll20/).
 
 ### Beirute 1975: Cidade do Encontro
 Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é a Paris do Oriente Médio e, para os imortais, um raro território neutro, mantido desde 1943 por uma trégua imposta por um Triunvirato de Anciões. Em dezembro, a cidade está partida pela Linha Verde, os grandes hotéis viraram fortalezas e a trégua caiu junto com o Estado. E pelo menos um imortal alimenta o caos de propósito.
@@ -92,6 +92,9 @@ Livro de cenário: **requer o Livro Básico**. Janeiro de 1975: Beirute ainda é
 - **Loresheets** e uma ficha de personagem própria.
 
 **Aviso de conteúdo:** uma cidade real no primeiro ano da Guerra Civil Libanesa. Milícias, violência sectária e atrocidades de guerra fazem parte do pano de fundo; calibre com a mesa antes.
+
+## Roll20
+Tudo para jogar no Roll20 (ficha própria, Mod scripts, mapas, pistas e tokens), com Narrador ou sem Narrador pelo Emulador, está em [`roll20/`](roll20/). Exige Roll20 Pro para quem cria o jogo.
 
 ## Créditos
 Escrito por **Uirá M. Resende**, a partir do seu *Highlander 5th Edition Revised* (2002) e edições anteriores. Reescrito em 2026 com o Claude Code (Anthropic) sob a direção do autor; ilustrações geradas com o Google Antigravity sob a direção de arte do autor. Créditos completos e agradecimentos aos vários jogos de Highlander, oficiais e de fãs, que o inspiraram estão no livro.

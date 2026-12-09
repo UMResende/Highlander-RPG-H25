@@ -79,7 +79,7 @@ Play **without a Storyteller**: everyone at the table is a player. **Requires th
 - **The Opponent:** a tactical AI that plays the antagonist in duels, so nobody has to fight a friend.
 - **Adventures Without a Storyteller:** the sealed-envelope method, where secrets open only when their trigger is met.
 - **Module I, Ailbe's Notebook / Module II, Beirut 1975:** the two adventures converted for Storyteller-less play.
-- **Appendix, the Emulator in Roll20:** installing and using the Mod script that does the Keeper's work (requires Roll20 Pro for the game creator; commands in Portuguese).
+- **Appendix, the Emulator in Roll20:** installing and using the Mod script that does the Keeper's work (requires Roll20 Pro for the game creator; commands in Portuguese). Scripts in [`roll20/`](roll20/).
 
 ### Beirut 1975: City of the Gathering
 A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still the Paris of the Middle East, and for Immortals a rare neutral ground, kept since 1943 by a truce enforced by a Triumvirate of Elders. By December, the city has split along the Green Line, the grand hotels are fortresses, and the truce has collapsed with the state. At least one Immortal is feeding the chaos on purpose.
@@ -92,6 +92,9 @@ A city sourcebook: **requires the Core Rulebook**. January 1975: Beirut is still
 - **Loresheets** and a dedicated character sheet.
 
 **Content note:** a real city in the opening year of the Lebanese Civil War. Militias, sectarian violence and wartime atrocities are part of the backdrop; calibrate with your table first.
+
+## Roll20
+Everything to play on Roll20 (custom character sheet, Mod scripts, maps, handouts and tokens), with a Storyteller or without one through the Storyteller Emulator, is in [`roll20/`](roll20/). Requires Roll20 Pro for the game creator; sheet and scripts are in Portuguese.
 
 ## Credits
 Written by **Uirá M. Resende**, from his *Highlander 5th Edition Revised* (2002) and earlier editions. Rewritten in 2026 with Claude Code (Anthropic) under the author's direction; illustrations generated with Google Antigravity under the author's art direction. Full credits and acknowledgements to the many official and fan Highlander games that inspired it are in the book.

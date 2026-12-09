@@ -1,0 +1,911 @@
+<!-- ==========================================================
+     Highlander: O Guerreiro Imortal — Edição de Crônicas (H25)
+     Ficha de personagem para Roll20 (Custom Sheet, exige Pro)
+     Cole este arquivo na aba "HTML Layout" e h25.css na aba "CSS Styling"
+     em Configurações do Jogo > Character Sheet Template > Custom.
+     Deixe "Legacy Sanitization" DESMARCADO.
+     ========================================================== -->
+
+<input type="hidden" class="qkhigh-flag" name="attr_qk_high" value="0">
+<input type="hidden" class="tab-flag" name="attr_aba" value="ficha">
+<div class="h25">
+
+<div class="header">
+  <div class="logo">HIGHLANDER<span>O Guerreiro Imortal · Edição de Crônicas</span></div>
+  <div class="tabs">
+    <button type="action" name="act_aba_ficha" class="tab t-ficha">Ficha</button>
+    <button type="action" name="act_aba_combate" class="tab t-combate">Aço</button>
+    <button type="action" name="act_aba_quickening" class="tab t-quickening">Quickening</button>
+    <button type="action" name="act_aba_historia" class="tab t-historia">História</button>
+    <button type="action" name="act_aba_criacao" class="tab t-criacao">Criação</button>
+  </div>
+</div>
+
+<!-- ================= BARRA DE ROLAGEM ================= -->
+<div class="rollbar">
+  <label>Modificador <input type="number" name="attr_mod_global" value="0" class="num"></label>
+  <label title="Gasta 1 ponto de Força de Vontade: +3 dados. Desmarca sozinho depois da rolagem."><input type="checkbox" name="attr_usar_fdv" value="1"> Força de Vontade (+3)</label>
+  <label title="+1 dado. Desmarca sozinho depois da rolagem."><input type="checkbox" name="attr_usar_esp" value="1"> Especialização (+1)</label>
+  <label title="Rerrola uma vez cada dado que falhou. Desmarca sozinho."><input type="checkbox" name="attr_usar_rotina" value="1"> Rotina</label>
+  <label>Explode em
+    <select name="attr_again">
+      <option value="10" selected>10 de novo</option>
+      <option value="9">9 de novo</option>
+      <option value="8">8 de novo</option>
+      <option value="0">sem explosão</option>
+    </select>
+  </label>
+  <label title="Durante um duelo a Quickening fica presa: nada de Proficiências nem Testes de Despertar."><input type="checkbox" name="attr_em_duelo" value="1"> Em duelo</label>
+  <label class="wp">Rolar para <select name="attr_whisper">
+      <option value="" selected>todos</option>
+      <option value="/w gm ">só o Narrador</option>
+  </select></label>
+</div>
+
+<!-- ================= ABA FICHA ================= -->
+<div class="page p-ficha">
+
+<div class="grid3 ident">
+  <label>Nome <input type="text" name="attr_character_name"></label>
+  <label>Jogador <input type="text" name="attr_jogador"></label>
+  <label>Crônica <input type="text" name="attr_cronica"></label>
+  <label>Conceito <input type="text" name="attr_conceito"></label>
+  <label>Caminho
+    <select name="attr_caminho">
+      <option value="">—</option>
+      <option>Emissário</option><option>Adepto</option><option>Artífice</option>
+      <option>A Lâmina</option><option>Cronista</option>
+    </select>
+  </label>
+  <label>Escola <input type="text" name="attr_escola"></label>
+  <label>Origem <input type="text" name="attr_origem"></label>
+  <label>Era <input type="text" name="attr_era"></label>
+  <label>Idade
+    <select name="attr_pacote">
+      <option value="jovem" selected>Jovem (&lt;100 anos)</option>
+      <option value="veterano">Veterano (100–300)</option>
+      <option value="anciao">Ancião (300–1.000)</option>
+      <option value="antigo">Antigo (&gt;1.000)</option>
+    </select>
+  </label>
+  <label>Virtude <input type="text" name="attr_virtude"></label>
+  <label>Vício <input type="text" name="attr_vicio"></label>
+  <label>Mestre <input type="text" name="attr_mestre"></label>
+</div>
+
+<h2>Atributos</h2>
+<div class="attrs">
+  <div class="rowlabels"><span>Poder</span><span>Refinamento</span><span>Resistência</span></div>
+  <div class="col"><h3>Mentais</h3>
+    <div class="trait"><button type="action" name="act_r_inteligencia" class="tname">Inteligência</button>
+      <div class="dots"><input type="radio" name="attr_inteligencia" value="0" class="zero"><input type="radio" name="attr_inteligencia" value="1" checked><input type="radio" name="attr_inteligencia" value="2"><input type="radio" name="attr_inteligencia" value="3"><input type="radio" name="attr_inteligencia" value="4"><input type="radio" name="attr_inteligencia" value="5"><input type="radio" name="attr_inteligencia" value="6" class="hi"><input type="radio" name="attr_inteligencia" value="7" class="hi"><input type="radio" name="attr_inteligencia" value="8" class="hi"><input type="radio" name="attr_inteligencia" value="9" class="hi"><input type="radio" name="attr_inteligencia" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_raciocinio" class="tname">Raciocínio</button>
+      <div class="dots"><input type="radio" name="attr_raciocinio" value="0" class="zero"><input type="radio" name="attr_raciocinio" value="1" checked><input type="radio" name="attr_raciocinio" value="2"><input type="radio" name="attr_raciocinio" value="3"><input type="radio" name="attr_raciocinio" value="4"><input type="radio" name="attr_raciocinio" value="5"><input type="radio" name="attr_raciocinio" value="6" class="hi"><input type="radio" name="attr_raciocinio" value="7" class="hi"><input type="radio" name="attr_raciocinio" value="8" class="hi"><input type="radio" name="attr_raciocinio" value="9" class="hi"><input type="radio" name="attr_raciocinio" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_determinacao" class="tname">Determinação</button>
+      <div class="dots"><input type="radio" name="attr_determinacao" value="0" class="zero"><input type="radio" name="attr_determinacao" value="1" checked><input type="radio" name="attr_determinacao" value="2"><input type="radio" name="attr_determinacao" value="3"><input type="radio" name="attr_determinacao" value="4"><input type="radio" name="attr_determinacao" value="5"><input type="radio" name="attr_determinacao" value="6" class="hi"><input type="radio" name="attr_determinacao" value="7" class="hi"><input type="radio" name="attr_determinacao" value="8" class="hi"><input type="radio" name="attr_determinacao" value="9" class="hi"><input type="radio" name="attr_determinacao" value="10" class="hi"><span></span></div></div>
+  </div>
+  <div class="col"><h3>Físicos</h3>
+    <div class="trait"><button type="action" name="act_r_forca" class="tname">Força</button>
+      <div class="dots"><input type="radio" name="attr_forca" value="0" class="zero"><input type="radio" name="attr_forca" value="1" checked><input type="radio" name="attr_forca" value="2"><input type="radio" name="attr_forca" value="3"><input type="radio" name="attr_forca" value="4"><input type="radio" name="attr_forca" value="5"><input type="radio" name="attr_forca" value="6" class="hi"><input type="radio" name="attr_forca" value="7" class="hi"><input type="radio" name="attr_forca" value="8" class="hi"><input type="radio" name="attr_forca" value="9" class="hi"><input type="radio" name="attr_forca" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_destreza" class="tname">Destreza</button>
+      <div class="dots"><input type="radio" name="attr_destreza" value="0" class="zero"><input type="radio" name="attr_destreza" value="1" checked><input type="radio" name="attr_destreza" value="2"><input type="radio" name="attr_destreza" value="3"><input type="radio" name="attr_destreza" value="4"><input type="radio" name="attr_destreza" value="5"><input type="radio" name="attr_destreza" value="6" class="hi"><input type="radio" name="attr_destreza" value="7" class="hi"><input type="radio" name="attr_destreza" value="8" class="hi"><input type="radio" name="attr_destreza" value="9" class="hi"><input type="radio" name="attr_destreza" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_vigor" class="tname">Vigor</button>
+      <div class="dots"><input type="radio" name="attr_vigor" value="0" class="zero"><input type="radio" name="attr_vigor" value="1" checked><input type="radio" name="attr_vigor" value="2"><input type="radio" name="attr_vigor" value="3"><input type="radio" name="attr_vigor" value="4"><input type="radio" name="attr_vigor" value="5"><input type="radio" name="attr_vigor" value="6" class="hi"><input type="radio" name="attr_vigor" value="7" class="hi"><input type="radio" name="attr_vigor" value="8" class="hi"><input type="radio" name="attr_vigor" value="9" class="hi"><input type="radio" name="attr_vigor" value="10" class="hi"><span></span></div></div>
+  </div>
+  <div class="col"><h3>Sociais</h3>
+    <div class="trait"><button type="action" name="act_r_presenca" class="tname">Presença</button>
+      <div class="dots"><input type="radio" name="attr_presenca" value="0" class="zero"><input type="radio" name="attr_presenca" value="1" checked><input type="radio" name="attr_presenca" value="2"><input type="radio" name="attr_presenca" value="3"><input type="radio" name="attr_presenca" value="4"><input type="radio" name="attr_presenca" value="5"><input type="radio" name="attr_presenca" value="6" class="hi"><input type="radio" name="attr_presenca" value="7" class="hi"><input type="radio" name="attr_presenca" value="8" class="hi"><input type="radio" name="attr_presenca" value="9" class="hi"><input type="radio" name="attr_presenca" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_manipulacao" class="tname">Manipulação</button>
+      <div class="dots"><input type="radio" name="attr_manipulacao" value="0" class="zero"><input type="radio" name="attr_manipulacao" value="1" checked><input type="radio" name="attr_manipulacao" value="2"><input type="radio" name="attr_manipulacao" value="3"><input type="radio" name="attr_manipulacao" value="4"><input type="radio" name="attr_manipulacao" value="5"><input type="radio" name="attr_manipulacao" value="6" class="hi"><input type="radio" name="attr_manipulacao" value="7" class="hi"><input type="radio" name="attr_manipulacao" value="8" class="hi"><input type="radio" name="attr_manipulacao" value="9" class="hi"><input type="radio" name="attr_manipulacao" value="10" class="hi"><span></span></div></div>
+    <div class="trait"><button type="action" name="act_r_autocontrole" class="tname">Autocontrole</button>
+      <div class="dots"><input type="radio" name="attr_autocontrole" value="0" class="zero"><input type="radio" name="attr_autocontrole" value="1" checked><input type="radio" name="attr_autocontrole" value="2"><input type="radio" name="attr_autocontrole" value="3"><input type="radio" name="attr_autocontrole" value="4"><input type="radio" name="attr_autocontrole" value="5"><input type="radio" name="attr_autocontrole" value="6" class="hi"><input type="radio" name="attr_autocontrole" value="7" class="hi"><input type="radio" name="attr_autocontrole" value="8" class="hi"><input type="radio" name="attr_autocontrole" value="9" class="hi"><input type="radio" name="attr_autocontrole" value="10" class="hi"><span></span></div></div>
+  </div>
+</div>
+
+<h2>Perícias <small>clique no nome para rolar · ☆ = favorecida pelo Caminho</small></h2>
+<div class="skills">
+<div class="col"><h3>Mentais <small>−3 sem treino</small></h3><div class="trait skill"><input type="checkbox" name="attr_erudicao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_erudicao" class="tname">Erudição</button><div class="dots"><input type="radio" name="attr_erudicao" value="0" class="zero" checked><input type="radio" name="attr_erudicao" value="1"><input type="radio" name="attr_erudicao" value="2"><input type="radio" name="attr_erudicao" value="3"><input type="radio" name="attr_erudicao" value="4"><input type="radio" name="attr_erudicao" value="5"><input type="radio" name="attr_erudicao" value="6" class="hi"><input type="radio" name="attr_erudicao" value="7" class="hi"><input type="radio" name="attr_erudicao" value="8" class="hi"><input type="radio" name="attr_erudicao" value="9" class="hi"><input type="radio" name="attr_erudicao" value="10" class="hi"><span></span></div><input type="text" name="attr_erudicao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_informatica_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_informatica" class="tname">Informática</button><div class="dots"><input type="radio" name="attr_informatica" value="0" class="zero" checked><input type="radio" name="attr_informatica" value="1"><input type="radio" name="attr_informatica" value="2"><input type="radio" name="attr_informatica" value="3"><input type="radio" name="attr_informatica" value="4"><input type="radio" name="attr_informatica" value="5"><input type="radio" name="attr_informatica" value="6" class="hi"><input type="radio" name="attr_informatica" value="7" class="hi"><input type="radio" name="attr_informatica" value="8" class="hi"><input type="radio" name="attr_informatica" value="9" class="hi"><input type="radio" name="attr_informatica" value="10" class="hi"><span></span></div><input type="text" name="attr_informatica_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_oficios_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_oficios" class="tname">Ofícios</button><div class="dots"><input type="radio" name="attr_oficios" value="0" class="zero" checked><input type="radio" name="attr_oficios" value="1"><input type="radio" name="attr_oficios" value="2"><input type="radio" name="attr_oficios" value="3"><input type="radio" name="attr_oficios" value="4"><input type="radio" name="attr_oficios" value="5"><input type="radio" name="attr_oficios" value="6" class="hi"><input type="radio" name="attr_oficios" value="7" class="hi"><input type="radio" name="attr_oficios" value="8" class="hi"><input type="radio" name="attr_oficios" value="9" class="hi"><input type="radio" name="attr_oficios" value="10" class="hi"><span></span></div><input type="text" name="attr_oficios_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_investigacao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_investigacao" class="tname">Investigação</button><div class="dots"><input type="radio" name="attr_investigacao" value="0" class="zero" checked><input type="radio" name="attr_investigacao" value="1"><input type="radio" name="attr_investigacao" value="2"><input type="radio" name="attr_investigacao" value="3"><input type="radio" name="attr_investigacao" value="4"><input type="radio" name="attr_investigacao" value="5"><input type="radio" name="attr_investigacao" value="6" class="hi"><input type="radio" name="attr_investigacao" value="7" class="hi"><input type="radio" name="attr_investigacao" value="8" class="hi"><input type="radio" name="attr_investigacao" value="9" class="hi"><input type="radio" name="attr_investigacao" value="10" class="hi"><span></span></div><input type="text" name="attr_investigacao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_medicina_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_medicina" class="tname">Medicina</button><div class="dots"><input type="radio" name="attr_medicina" value="0" class="zero" checked><input type="radio" name="attr_medicina" value="1"><input type="radio" name="attr_medicina" value="2"><input type="radio" name="attr_medicina" value="3"><input type="radio" name="attr_medicina" value="4"><input type="radio" name="attr_medicina" value="5"><input type="radio" name="attr_medicina" value="6" class="hi"><input type="radio" name="attr_medicina" value="7" class="hi"><input type="radio" name="attr_medicina" value="8" class="hi"><input type="radio" name="attr_medicina" value="9" class="hi"><input type="radio" name="attr_medicina" value="10" class="hi"><span></span></div><input type="text" name="attr_medicina_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_ocultismo_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_ocultismo" class="tname">Ocultismo</button><div class="dots"><input type="radio" name="attr_ocultismo" value="0" class="zero" checked><input type="radio" name="attr_ocultismo" value="1"><input type="radio" name="attr_ocultismo" value="2"><input type="radio" name="attr_ocultismo" value="3"><input type="radio" name="attr_ocultismo" value="4"><input type="radio" name="attr_ocultismo" value="5"><input type="radio" name="attr_ocultismo" value="6" class="hi"><input type="radio" name="attr_ocultismo" value="7" class="hi"><input type="radio" name="attr_ocultismo" value="8" class="hi"><input type="radio" name="attr_ocultismo" value="9" class="hi"><input type="radio" name="attr_ocultismo" value="10" class="hi"><span></span></div><input type="text" name="attr_ocultismo_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_politica_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_politica" class="tname">Política</button><div class="dots"><input type="radio" name="attr_politica" value="0" class="zero" checked><input type="radio" name="attr_politica" value="1"><input type="radio" name="attr_politica" value="2"><input type="radio" name="attr_politica" value="3"><input type="radio" name="attr_politica" value="4"><input type="radio" name="attr_politica" value="5"><input type="radio" name="attr_politica" value="6" class="hi"><input type="radio" name="attr_politica" value="7" class="hi"><input type="radio" name="attr_politica" value="8" class="hi"><input type="radio" name="attr_politica" value="9" class="hi"><input type="radio" name="attr_politica" value="10" class="hi"><span></span></div><input type="text" name="attr_politica_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_ciencias_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_ciencias" class="tname">Ciências</button><div class="dots"><input type="radio" name="attr_ciencias" value="0" class="zero" checked><input type="radio" name="attr_ciencias" value="1"><input type="radio" name="attr_ciencias" value="2"><input type="radio" name="attr_ciencias" value="3"><input type="radio" name="attr_ciencias" value="4"><input type="radio" name="attr_ciencias" value="5"><input type="radio" name="attr_ciencias" value="6" class="hi"><input type="radio" name="attr_ciencias" value="7" class="hi"><input type="radio" name="attr_ciencias" value="8" class="hi"><input type="radio" name="attr_ciencias" value="9" class="hi"><input type="radio" name="attr_ciencias" value="10" class="hi"><span></span></div><input type="text" name="attr_ciencias_esp" class="esp" placeholder="especializações"></div></div><div class="col"><h3>Físicas <small>−1 sem treino</small></h3><div class="trait skill"><input type="checkbox" name="attr_esportes_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_esportes" class="tname">Esportes</button><div class="dots"><input type="radio" name="attr_esportes" value="0" class="zero" checked><input type="radio" name="attr_esportes" value="1"><input type="radio" name="attr_esportes" value="2"><input type="radio" name="attr_esportes" value="3"><input type="radio" name="attr_esportes" value="4"><input type="radio" name="attr_esportes" value="5"><input type="radio" name="attr_esportes" value="6" class="hi"><input type="radio" name="attr_esportes" value="7" class="hi"><input type="radio" name="attr_esportes" value="8" class="hi"><input type="radio" name="attr_esportes" value="9" class="hi"><input type="radio" name="attr_esportes" value="10" class="hi"><span></span></div><input type="text" name="attr_esportes_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_briga_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_briga" class="tname">Briga</button><div class="dots"><input type="radio" name="attr_briga" value="0" class="zero" checked><input type="radio" name="attr_briga" value="1"><input type="radio" name="attr_briga" value="2"><input type="radio" name="attr_briga" value="3"><input type="radio" name="attr_briga" value="4"><input type="radio" name="attr_briga" value="5"><input type="radio" name="attr_briga" value="6" class="hi"><input type="radio" name="attr_briga" value="7" class="hi"><input type="radio" name="attr_briga" value="8" class="hi"><input type="radio" name="attr_briga" value="9" class="hi"><input type="radio" name="attr_briga" value="10" class="hi"><span></span></div><input type="text" name="attr_briga_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_conducao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_conducao" class="tname">Condução</button><div class="dots"><input type="radio" name="attr_conducao" value="0" class="zero" checked><input type="radio" name="attr_conducao" value="1"><input type="radio" name="attr_conducao" value="2"><input type="radio" name="attr_conducao" value="3"><input type="radio" name="attr_conducao" value="4"><input type="radio" name="attr_conducao" value="5"><input type="radio" name="attr_conducao" value="6" class="hi"><input type="radio" name="attr_conducao" value="7" class="hi"><input type="radio" name="attr_conducao" value="8" class="hi"><input type="radio" name="attr_conducao" value="9" class="hi"><input type="radio" name="attr_conducao" value="10" class="hi"><span></span></div><input type="text" name="attr_conducao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_armas_fogo_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_armas_fogo" class="tname">Armas de Fogo</button><div class="dots"><input type="radio" name="attr_armas_fogo" value="0" class="zero" checked><input type="radio" name="attr_armas_fogo" value="1"><input type="radio" name="attr_armas_fogo" value="2"><input type="radio" name="attr_armas_fogo" value="3"><input type="radio" name="attr_armas_fogo" value="4"><input type="radio" name="attr_armas_fogo" value="5"><input type="radio" name="attr_armas_fogo" value="6" class="hi"><input type="radio" name="attr_armas_fogo" value="7" class="hi"><input type="radio" name="attr_armas_fogo" value="8" class="hi"><input type="radio" name="attr_armas_fogo" value="9" class="hi"><input type="radio" name="attr_armas_fogo" value="10" class="hi"><span></span></div><input type="text" name="attr_armas_fogo_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_furto_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_furto" class="tname">Furto</button><div class="dots"><input type="radio" name="attr_furto" value="0" class="zero" checked><input type="radio" name="attr_furto" value="1"><input type="radio" name="attr_furto" value="2"><input type="radio" name="attr_furto" value="3"><input type="radio" name="attr_furto" value="4"><input type="radio" name="attr_furto" value="5"><input type="radio" name="attr_furto" value="6" class="hi"><input type="radio" name="attr_furto" value="7" class="hi"><input type="radio" name="attr_furto" value="8" class="hi"><input type="radio" name="attr_furto" value="9" class="hi"><input type="radio" name="attr_furto" value="10" class="hi"><span></span></div><input type="text" name="attr_furto_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_furtividade_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_furtividade" class="tname">Furtividade</button><div class="dots"><input type="radio" name="attr_furtividade" value="0" class="zero" checked><input type="radio" name="attr_furtividade" value="1"><input type="radio" name="attr_furtividade" value="2"><input type="radio" name="attr_furtividade" value="3"><input type="radio" name="attr_furtividade" value="4"><input type="radio" name="attr_furtividade" value="5"><input type="radio" name="attr_furtividade" value="6" class="hi"><input type="radio" name="attr_furtividade" value="7" class="hi"><input type="radio" name="attr_furtividade" value="8" class="hi"><input type="radio" name="attr_furtividade" value="9" class="hi"><input type="radio" name="attr_furtividade" value="10" class="hi"><span></span></div><input type="text" name="attr_furtividade_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_sobrevivencia_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_sobrevivencia" class="tname">Sobrevivência</button><div class="dots"><input type="radio" name="attr_sobrevivencia" value="0" class="zero" checked><input type="radio" name="attr_sobrevivencia" value="1"><input type="radio" name="attr_sobrevivencia" value="2"><input type="radio" name="attr_sobrevivencia" value="3"><input type="radio" name="attr_sobrevivencia" value="4"><input type="radio" name="attr_sobrevivencia" value="5"><input type="radio" name="attr_sobrevivencia" value="6" class="hi"><input type="radio" name="attr_sobrevivencia" value="7" class="hi"><input type="radio" name="attr_sobrevivencia" value="8" class="hi"><input type="radio" name="attr_sobrevivencia" value="9" class="hi"><input type="radio" name="attr_sobrevivencia" value="10" class="hi"><span></span></div><input type="text" name="attr_sobrevivencia_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_armas_brancas_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_armas_brancas" class="tname">Armas Brancas</button><div class="dots"><input type="radio" name="attr_armas_brancas" value="0" class="zero" checked><input type="radio" name="attr_armas_brancas" value="1"><input type="radio" name="attr_armas_brancas" value="2"><input type="radio" name="attr_armas_brancas" value="3"><input type="radio" name="attr_armas_brancas" value="4"><input type="radio" name="attr_armas_brancas" value="5"><input type="radio" name="attr_armas_brancas" value="6" class="hi"><input type="radio" name="attr_armas_brancas" value="7" class="hi"><input type="radio" name="attr_armas_brancas" value="8" class="hi"><input type="radio" name="attr_armas_brancas" value="9" class="hi"><input type="radio" name="attr_armas_brancas" value="10" class="hi"><span></span></div><input type="text" name="attr_armas_brancas_esp" class="esp" placeholder="especializações"></div></div><div class="col"><h3>Sociais <small>−1 sem treino</small></h3><div class="trait skill"><input type="checkbox" name="attr_trato_animais_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_trato_animais" class="tname">Trato com Animais</button><div class="dots"><input type="radio" name="attr_trato_animais" value="0" class="zero" checked><input type="radio" name="attr_trato_animais" value="1"><input type="radio" name="attr_trato_animais" value="2"><input type="radio" name="attr_trato_animais" value="3"><input type="radio" name="attr_trato_animais" value="4"><input type="radio" name="attr_trato_animais" value="5"><input type="radio" name="attr_trato_animais" value="6" class="hi"><input type="radio" name="attr_trato_animais" value="7" class="hi"><input type="radio" name="attr_trato_animais" value="8" class="hi"><input type="radio" name="attr_trato_animais" value="9" class="hi"><input type="radio" name="attr_trato_animais" value="10" class="hi"><span></span></div><input type="text" name="attr_trato_animais_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_empatia_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_empatia" class="tname">Empatia</button><div class="dots"><input type="radio" name="attr_empatia" value="0" class="zero" checked><input type="radio" name="attr_empatia" value="1"><input type="radio" name="attr_empatia" value="2"><input type="radio" name="attr_empatia" value="3"><input type="radio" name="attr_empatia" value="4"><input type="radio" name="attr_empatia" value="5"><input type="radio" name="attr_empatia" value="6" class="hi"><input type="radio" name="attr_empatia" value="7" class="hi"><input type="radio" name="attr_empatia" value="8" class="hi"><input type="radio" name="attr_empatia" value="9" class="hi"><input type="radio" name="attr_empatia" value="10" class="hi"><span></span></div><input type="text" name="attr_empatia_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_expressao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_expressao" class="tname">Expressão</button><div class="dots"><input type="radio" name="attr_expressao" value="0" class="zero" checked><input type="radio" name="attr_expressao" value="1"><input type="radio" name="attr_expressao" value="2"><input type="radio" name="attr_expressao" value="3"><input type="radio" name="attr_expressao" value="4"><input type="radio" name="attr_expressao" value="5"><input type="radio" name="attr_expressao" value="6" class="hi"><input type="radio" name="attr_expressao" value="7" class="hi"><input type="radio" name="attr_expressao" value="8" class="hi"><input type="radio" name="attr_expressao" value="9" class="hi"><input type="radio" name="attr_expressao" value="10" class="hi"><span></span></div><input type="text" name="attr_expressao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_intimidacao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_intimidacao" class="tname">Intimidação</button><div class="dots"><input type="radio" name="attr_intimidacao" value="0" class="zero" checked><input type="radio" name="attr_intimidacao" value="1"><input type="radio" name="attr_intimidacao" value="2"><input type="radio" name="attr_intimidacao" value="3"><input type="radio" name="attr_intimidacao" value="4"><input type="radio" name="attr_intimidacao" value="5"><input type="radio" name="attr_intimidacao" value="6" class="hi"><input type="radio" name="attr_intimidacao" value="7" class="hi"><input type="radio" name="attr_intimidacao" value="8" class="hi"><input type="radio" name="attr_intimidacao" value="9" class="hi"><input type="radio" name="attr_intimidacao" value="10" class="hi"><span></span></div><input type="text" name="attr_intimidacao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_persuasao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_persuasao" class="tname">Persuasão</button><div class="dots"><input type="radio" name="attr_persuasao" value="0" class="zero" checked><input type="radio" name="attr_persuasao" value="1"><input type="radio" name="attr_persuasao" value="2"><input type="radio" name="attr_persuasao" value="3"><input type="radio" name="attr_persuasao" value="4"><input type="radio" name="attr_persuasao" value="5"><input type="radio" name="attr_persuasao" value="6" class="hi"><input type="radio" name="attr_persuasao" value="7" class="hi"><input type="radio" name="attr_persuasao" value="8" class="hi"><input type="radio" name="attr_persuasao" value="9" class="hi"><input type="radio" name="attr_persuasao" value="10" class="hi"><span></span></div><input type="text" name="attr_persuasao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_socializacao_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_socializacao" class="tname">Socialização</button><div class="dots"><input type="radio" name="attr_socializacao" value="0" class="zero" checked><input type="radio" name="attr_socializacao" value="1"><input type="radio" name="attr_socializacao" value="2"><input type="radio" name="attr_socializacao" value="3"><input type="radio" name="attr_socializacao" value="4"><input type="radio" name="attr_socializacao" value="5"><input type="radio" name="attr_socializacao" value="6" class="hi"><input type="radio" name="attr_socializacao" value="7" class="hi"><input type="radio" name="attr_socializacao" value="8" class="hi"><input type="radio" name="attr_socializacao" value="9" class="hi"><input type="radio" name="attr_socializacao" value="10" class="hi"><span></span></div><input type="text" name="attr_socializacao_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_manha_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_manha" class="tname">Manha</button><div class="dots"><input type="radio" name="attr_manha" value="0" class="zero" checked><input type="radio" name="attr_manha" value="1"><input type="radio" name="attr_manha" value="2"><input type="radio" name="attr_manha" value="3"><input type="radio" name="attr_manha" value="4"><input type="radio" name="attr_manha" value="5"><input type="radio" name="attr_manha" value="6" class="hi"><input type="radio" name="attr_manha" value="7" class="hi"><input type="radio" name="attr_manha" value="8" class="hi"><input type="radio" name="attr_manha" value="9" class="hi"><input type="radio" name="attr_manha" value="10" class="hi"><span></span></div><input type="text" name="attr_manha_esp" class="esp" placeholder="especializações"></div><div class="trait skill"><input type="checkbox" name="attr_labia_fav" value="1" class="fav" title="Perícia favorecida pelo Caminho"><button type="action" name="act_r_labia" class="tname">Lábia</button><div class="dots"><input type="radio" name="attr_labia" value="0" class="zero" checked><input type="radio" name="attr_labia" value="1"><input type="radio" name="attr_labia" value="2"><input type="radio" name="attr_labia" value="3"><input type="radio" name="attr_labia" value="4"><input type="radio" name="attr_labia" value="5"><input type="radio" name="attr_labia" value="6" class="hi"><input type="radio" name="attr_labia" value="7" class="hi"><input type="radio" name="attr_labia" value="8" class="hi"><input type="radio" name="attr_labia" value="9" class="hi"><input type="radio" name="attr_labia" value="10" class="hi"><span></span></div><input type="text" name="attr_labia_esp" class="esp" placeholder="especializações"></div></div>
+</div>
+
+<div class="grid2">
+  <div>
+    <h2>Méritos</h2>
+    <fieldset class="repeating_meritos">
+      <div class="rrow"><input type="text" name="attr_nome" placeholder="Mérito"><input type="number" name="attr_pontos" class="num" value="1" min="0" max="5" title="Pontos"><input type="text" name="attr_nota" placeholder="nota" class="note"></div>
+    </fieldset>
+  </div>
+  <div>
+    <h2>Vantagens</h2>
+    <div class="adv">
+      <div class="advbox"><b>Força de Vontade</b>
+        <div><input type="number" name="attr_fdv" value="2" class="num" title="atual"> / <input type="number" name="attr_fdv_max" value="2" class="num" readonly title="Determinação + Autocontrole"></div></div>
+      <div class="advbox"><b>Humanidade</b>
+        <div class="dots hum"><input type="radio" name="attr_humanidade" value="0" class="zero"><input type="radio" name="attr_humanidade" value="1"><input type="radio" name="attr_humanidade" value="2"><input type="radio" name="attr_humanidade" value="3"><input type="radio" name="attr_humanidade" value="4"><input type="radio" name="attr_humanidade" value="5"><input type="radio" name="attr_humanidade" value="6"><input type="radio" name="attr_humanidade" value="7" checked><input type="radio" name="attr_humanidade" value="8"><input type="radio" name="attr_humanidade" value="9"><input type="radio" name="attr_humanidade" value="10"><span></span></div></div>
+      <div class="advbox"><b>Defesa</b> <input type="number" name="attr_defesa" value="1" class="num big" readonly>
+        <small>armado: <input type="number" name="attr_defesa_armado" value="1" class="num" readonly></small>
+        <label class="sm"><input type="checkbox" name="attr_combate_defensivo" value="1"> Combate Defensivo (Armas Brancas)</label></div>
+      <div class="advbox"><b>Iniciativa</b> <input type="number" name="attr_iniciativa" value="2" class="num big" readonly>
+        <button type="action" name="act_iniciativa" class="btn">Rolar</button></div>
+      <div class="advbox"><b>Deslocamento</b> <input type="number" name="attr_deslocamento" value="7" class="num" readonly> m</div>
+      <div class="advbox"><b>Tamanho</b> <input type="number" name="attr_tamanho" value="5" class="num"></div>
+      <div class="advbox adj"><b>Ajustes de Méritos</b>
+        <label title="Ex.: Vigor de Ferro, ou PNJs do livro">Vitalidade <input type="number" name="attr_vit_bonus" value="0" class="num"></label>
+        <label title="Ex.: Reflexos Rápidos">Iniciativa <input type="number" name="attr_ini_bonus" value="0" class="num"></label>
+        <label>Defesa <input type="number" name="attr_def_bonus" value="0" class="num"></label></div>
+    </div>
+  </div>
+</div>
+
+<h2>Vitalidade <small>penalidade atual: <input type="number" name="attr_pen_ferimento" value="0" class="num inline" readonly></small></h2>
+<div class="health">
+  <input type="hidden" name="attr_vitalidade" value="6">
+  <div class="boxes">
+    <input type="hidden" name="attr_hb1" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb2" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb3" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb4" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb5" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb6" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb7" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb8" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb9" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb10" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb11" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb12" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb13" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb14" value="0" class="hbv"><span class="hb"></span><input type="hidden" name="attr_hb15" value="0" class="hbv"><span class="hb"></span>
+  </div>
+  <div class="dmgctl">
+    <span>contusivo <input type="number" name="attr_dano_c" value="0" class="num"></span>
+    <span>letal <input type="number" name="attr_dano_l" value="0" class="num"></span>
+    <span>agravado <input type="number" name="attr_dano_a" value="0" class="num"></span>
+    <button type="action" name="act_dano_c" class="btn" title="Sofrer 1 de dano contusivo">+ /</button>
+    <button type="action" name="act_dano_l" class="btn" title="Sofrer 1 de dano letal">+ X</button>
+    <button type="action" name="act_dano_a" class="btn" title="Sofrer 1 de dano agravado">+ ✱</button>
+    <button type="action" name="act_cura" class="btn" title="Curar 1 ponto (o dano menos grave primeiro)">curar</button>
+  </div>
+  <input type="hidden" class="desesp-flag" name="attr_desespero" value="0">
+  <div class="desesp">Desespero: Perícias favorecidas ignoram a penalidade<span class="ult"> e ganham +2 dados</span>.</div>
+</div>
+
+</div><!-- /p-ficha -->
+
+<!-- ================= ABA AÇO ================= -->
+<div class="page p-combate">
+  <h2>Armas <small>dano = sucessos + dano da arma</small></h2>
+  <div class="whead"><span>Arma</span><span>Dano</span><span>Inic.</span><span>For</span><span>Tam</span><span>Atributo</span><span>Perícia</span><span>Explode</span><span>Qualidades</span><span>Decapita</span><span></span></div>
+  <fieldset class="repeating_armas">
+    <div class="wrow">
+      <input type="text" name="attr_nome" placeholder="Rapieira">
+      <input type="number" name="attr_dano" value="1" class="num">
+      <input type="number" name="attr_inic" value="0" class="num">
+      <input type="number" name="attr_for" value="1" class="num">
+      <input type="number" name="attr_tam" value="2" class="num">
+      <select name="attr_atrib"><option value="forca" selected>Força</option><option value="destreza">Destreza</option></select>
+      <select name="attr_pericia"><option value="armas_brancas" selected>Armas Brancas</option><option value="briga">Briga</option><option value="armas_fogo">Armas de Fogo</option><option value="esportes">Esportes</option></select>
+      <select name="attr_again"><option value="10" selected>10</option><option value="9">9</option><option value="8">8</option></select>
+      <input type="text" name="attr_qual" placeholder="Perfurante 1, Guarda">
+      <input type="checkbox" name="attr_decapita" value="1">
+      <button type="action" name="act_atacar" class="btn">Atacar</button>
+    </div>
+  </fieldset>
+  <p class="hint">Armas de fogo e arcos ignoram a Defesa. Com Refinamento em Combate, troque o Atributo para Destreza. O ataque pergunta a Defesa do alvo e a penalidade de Alvo Específico.</p>
+
+  <div class="grid2">
+    <div>
+      <h2>Estilos de Luta</h2>
+      <fieldset class="repeating_estilos">
+        <div class="rrow"><input type="text" name="attr_nome" placeholder="Esgrima Clássica"><input type="number" name="attr_nivel" value="1" class="num" min="1" max="5"><textarea name="attr_manobras" placeholder="• Em Guarda — …&#10;•• Finta no Tempo — …"></textarea></div>
+      </fieldset>
+    </div>
+    <div>
+      <h2>Lâmina Vinculada</h2>
+      <label>Lâmina <input type="text" name="attr_lamina_nome" placeholder="a rapieira de Ailbe"></label>
+      <label>Pontos <input type="number" name="attr_lamina_pontos" value="1" class="num"></label>
+      <textarea name="attr_lamina_nota" placeholder="história da lâmina"></textarea>
+      <h2>Truques de combate</h2>
+      <table class="ref">
+        <tr><th>Truque</th><th>Custo</th></tr>
+        <tr><td>Finta · Repelir · Encurtar a Distância · Contra-ataque · Golpe de Pomo · Cambalear</td><td>1</td></tr>
+        <tr><td>Derrubar · Desarmar · Amarração · Inutilizar · Prender</td><td>2*</td></tr>
+        <tr><td>Partir · Garganta Cortada</td><td>3*</td></tr>
+      </table>
+      <p class="hint">* exigem sucesso excepcional (5+), salvo se um Estilo os conceder. Cada sucesso gasto em Truque é 1 de dano a menos.</p>
+    </div>
+  </div>
+  <h2>Estados</h2>
+  <div class="states">
+    <label><input type="checkbox" name="attr_st_derrotado" value="1"> Derrotado</label>
+    <label><input type="checkbox" name="attr_st_sangrando" value="1"> Sangrando (−1)</label>
+    <label><input type="checkbox" name="attr_st_atordoado" value="1"> Atordoado</label>
+    <label><input type="checkbox" name="attr_st_caido" value="1"> Caído</label>
+    <label><input type="checkbox" name="attr_st_braco" value="1"> Braço Inutilizado</label>
+    <label><input type="checkbox" name="attr_st_perna" value="1"> Perna Inutilizada</label>
+    <label><input type="checkbox" name="attr_st_garganta" value="1"> Garganta Cortada (−2 Físicas)</label>
+    <label><input type="checkbox" name="attr_st_preso" value="1"> Preso</label>
+    <label><input type="checkbox" name="attr_st_cego" value="1"> Cego</label>
+  </div>
+  <p class="hint">Sangrando e Garganta Cortada entram sozinhos nas paradas. Os outros Estados servem de lembrete.</p>
+</div>
+
+<!-- ================= ABA QUICKENING ================= -->
+<div class="page p-quickening">
+  <div class="grid2">
+    <div>
+      <h2>Quickening</h2>
+      <div class="dots qk"><input type="radio" name="attr_quickening" value="1" checked><input type="radio" name="attr_quickening" value="2"><input type="radio" name="attr_quickening" value="3"><input type="radio" name="attr_quickening" value="4"><input type="radio" name="attr_quickening" value="5"><input type="radio" name="attr_quickening" value="6"><input type="radio" name="attr_quickening" value="7"><input type="radio" name="attr_quickening" value="8"><input type="radio" name="attr_quickening" value="9"><input type="radio" name="attr_quickening" value="10"><span></span></div>
+      <label>Essência <input type="number" name="attr_essencia" value="0" class="num"></label>
+      <p class="hint">Retorno da morte: <input type="text" name="attr_retorno" value="1d10 horas" readonly class="ro"> · Rerrolagens de Despertar por cena: <input type="number" name="attr_rerrolagens" value="0" readonly class="num"></p>
+    </div>
+    <div>
+      <h2>Agitação</h2>
+      <div class="dots agit"><input type="radio" name="attr_agitacao" value="0" class="zero"><input type="radio" name="attr_agitacao" value="1" checked><input type="radio" name="attr_agitacao" value="2"><input type="radio" name="attr_agitacao" value="3"><input type="radio" name="attr_agitacao" value="4"><input type="radio" name="attr_agitacao" value="5"><span></span></div>
+      <p class="hint">Cada ponto de Agitação vira um dado de Quickening em toda rolagem. Agitação 0 só existe em Solo Sagrado (Quietude).</p>
+      <button type="action" name="act_despertar" class="btn">Teste de Despertar</button>
+      <button type="action" name="act_localizar" class="btn">Localizar (Pressentimento)</button>
+      <button type="action" name="act_acalmar" class="btn" title="Noite tranquila, cena com Pedra de Toque ou hora em Solo Sagrado">Acalmar −1</button>
+    </div>
+  </div>
+
+  <h2>Poderes inatos</h2>
+  <ul class="innate">
+    <li><b>•</b> Pressentimento · Cura imortal · Retorno</li>
+    <li class="q2"><b>••</b> Breathe Aquam (1 Despertar: sem ar por uma cena)</li>
+    <li class="q3"><b>•••</b> Autorreposição (cada Despertar: 2 contusivo ou 1 letal; 3 Despertares: 1 agravado)</li>
+    <li class="q4"><b>••••</b> Aprimoramento do Corpo (1 Despertar por +1 Físico, até metade da Quickening)</li>
+    <li class="q5"><b>•••••</b> Regeneração (1 contusivo ou letal por turno, sem custo)</li>
+  </ul>
+
+  <h2>Proficiências <small>o botão rola Atributo + Perícia + nível e faz os Testes de Despertar</small></h2>
+  <div class="phead"><span>Caminho</span><span>Nível</span><span>Poder</span><span>Atributo</span><span>Perícia</span><span>Despertar</span><span></span></div>
+  <fieldset class="repeating_proficiencias">
+    <div class="prow">
+      <select name="attr_caminho">
+        <option>Foco</option><option>Celeridade</option><option>Lâmina Viva</option>
+        <option>Andar no Ar</option><option>Controle da Forma</option><option>Cura</option>
+        <option>Ilusão</option><option>Instintos</option><option>Presença</option><option>Teleporte</option>
+      </select>
+      <input type="number" name="attr_nivel" value="1" class="num" min="1" max="5">
+      <input type="text" name="attr_poder" placeholder="nome do poder">
+      <select name="attr_atrib"><option value="inteligencia">Inteligência</option><option value="raciocinio" selected>Raciocínio</option><option value="determinacao">Determinação</option><option value="forca">Força</option><option value="destreza">Destreza</option><option value="vigor">Vigor</option><option value="presenca">Presença</option><option value="manipulacao">Manipulação</option><option value="autocontrole">Autocontrole</option></select>
+      <select name="attr_pericia"><option value="">—</option><option value="erudicao">Erudição</option><option value="informatica">Informática</option><option value="oficios">Ofícios</option><option value="investigacao">Investigação</option><option value="medicina">Medicina</option><option value="ocultismo">Ocultismo</option><option value="politica">Política</option><option value="ciencias">Ciências</option><option value="esportes">Esportes</option><option value="briga">Briga</option><option value="conducao">Condução</option><option value="armas_fogo">Armas de Fogo</option><option value="furto">Furto</option><option value="furtividade">Furtividade</option><option value="sobrevivencia">Sobrevivência</option><option value="armas_brancas">Armas Brancas</option><option value="trato_animais">Trato com Animais</option><option value="empatia">Empatia</option><option value="expressao">Expressão</option><option value="intimidacao">Intimidação</option><option value="persuasao">Persuasão</option><option value="socializacao">Socialização</option><option value="manha">Manha</option><option value="labia">Lábia</option></select>
+      <input type="number" name="attr_custo" value="1" class="num" min="0" max="5">
+      <button type="action" name="act_ativar" class="btn">Ativar</button>
+      <textarea name="attr_efeito" placeholder="efeito"></textarea>
+    </div>
+  </fieldset>
+
+  <h2>Traços absorvidos <small>o Arrebatamento anota aqui o que o caído tinha acima de você; gaste Essência para subir até esse nível</small></h2>
+  <fieldset class="repeating_absorvidos">
+    <div class="rrow"><input type="text" name="attr_caido" placeholder="imortal caído" class="note"><input type="text" name="attr_traco" placeholder="traço"><input type="number" name="attr_nivel" value="1" class="num"></div>
+  </fieldset>
+
+  <h2>Condições</h2>
+  <fieldset class="repeating_condicoes">
+    <div class="rrow"><input type="text" name="attr_nome" placeholder="Inspirado, Exposto, A Ânsia…"><label class="sm"><input type="checkbox" name="attr_persistente" value="1"> persistente</label><input type="text" name="attr_nota" class="note" placeholder="resolução"></div>
+  </fieldset>
+</div>
+
+<!-- ================= ABA HISTÓRIA ================= -->
+<div class="page p-historia">
+  <div class="grid2">
+    <div>
+      <h2>Aspirações</h2>
+      <input type="text" name="attr_asp1" placeholder="curto prazo"><input type="text" name="attr_asp2" placeholder="curto prazo"><input type="text" name="attr_asp3" placeholder="longo prazo">
+      <h2>Pedras de Toque</h2>
+      <fieldset class="repeating_pedras">
+        <div class="rrow"><input type="text" name="attr_nome" placeholder="pessoa, lugar ou objeto mortal"><label class="sm"><input type="checkbox" name="attr_intacta" value="1" checked> intacta</label></div>
+      </fieldset>
+      <h2>Vínculos Fatídicos</h2>
+      <fieldset class="repeating_vinculos">
+        <div class="rrow"><input type="text" name="attr_nome" placeholder="Ailbe de Midhe (mestre)"><input type="number" name="attr_valor" value="1" min="-5" max="5" class="num"><label class="sm"><input type="checkbox" name="attr_usado" value="1"> usado na sessão</label></div>
+      </fieldset>
+    </div>
+    <div>
+      <h2>Experiência</h2>
+      <div class="xp">
+        <label>Batidas <input type="number" name="attr_batidas" value="0" class="num"></label>
+        <label>Experiência <input type="number" name="attr_xp" value="0" class="num"></label>
+        <label>Gasta <input type="number" name="attr_xp_gasta" value="0" class="num"></label>
+      </div>
+      <p class="hint">A cada 5 Batidas, a ficha converte em 1 de Experiência.</p>
+      <h2>Último Indulto</h2>
+      <label class="sm"><input type="checkbox" name="attr_ultimo_indulto" value="1"> já usado (a próxima lâmina cai)</label>
+      <input type="text" name="attr_mutilado" placeholder="Condição Persistente Mutilado: qual?">
+      <h2>Pontos de ruptura</h2>
+      <textarea name="attr_ruptura" placeholder="A pior coisa que já fiz… A pior coisa que me imagino fazendo…"></textarea>
+    </div>
+  </div>
+  <h2>Primeira Morte</h2>
+  <textarea name="attr_primeira_morte" class="tall"></textarea>
+  <h2>Os séculos</h2>
+  <textarea name="attr_historia" class="tall" placeholder="nascimento, mestre, identidades, onde esteve em cada era"></textarea>
+  <h2>Identidades</h2>
+  <fieldset class="repeating_identidades">
+    <div class="rrow"><input type="text" name="attr_nome" placeholder="nome"><input type="text" name="attr_periodo" placeholder="período e lugar" class="note"></div>
+  </fieldset>
+</div>
+
+</div><!-- /h25 -->
+
+<!-- ================= ABA CRIAÇÃO ================= -->
+<div class="page p-criacao">
+  <h2>Assistente de criação <small>Nascido de Novo: confere os pontos enquanto você preenche a ficha</small></h2>
+  <div class="grid3">
+    <label>Prioridade dos Atributos
+      <select name="attr_prio_attr"><option value="mfs" selected>Mentais · Físicos · Sociais</option><option value="msf">Mentais · Sociais · Físicos</option>
+        <option value="fms">Físicos · Mentais · Sociais</option><option value="fsm">Físicos · Sociais · Mentais</option>
+        <option value="smf">Sociais · Mentais · Físicos</option><option value="sfm">Sociais · Físicos · Mentais</option></select></label>
+    <label>Prioridade das Perícias
+      <select name="attr_prio_per"><option value="mfs" selected>Mentais · Físicas · Sociais</option><option value="msf">Mentais · Sociais · Físicas</option>
+        <option value="fms">Físicas · Mentais · Sociais</option><option value="fsm">Físicas · Sociais · Mentais</option>
+        <option value="smf">Sociais · Mentais · Físicas</option><option value="sfm">Sociais · Físicas · Mentais</option></select></label>
+    <p class="hint">A idade (aba Ficha) define a Quickening, a Humanidade e os pontos extras.</p>
+  </div>
+  <input type="hidden" class="cri-flag" name="attr_cri_ok" value="0">
+  <div class="cri">
+    <h3>Pontos</h3><textarea name="attr_cri_resumo" readonly class="tall"></textarea>
+    <h3>O que conferir</h3><textarea name="attr_cri_problemas" readonly class="tall"></textarea>
+  </div>
+  <h3>Os passos</h3>
+  <ol class="passos">
+    <li><b>Conceito:</b> quem era, como morreu, quem ensinou; escolha a idade.</li>
+    <li><b>Âncoras:</b> Virtude, Vício, três Aspirações, perguntas de ponto de ruptura (aba História).</li>
+    <li><b>Atributos:</b> 5/4/3 pontos pela prioridade (mais os da idade).</li>
+    <li><b>Perícias:</b> 11/7/4, três Especializações; +2 nas favorecidas do Caminho, +1 da Origem, +1 da Era.</li>
+    <li><b>Caminho:</b> Escola, Origem e Era; marque as favorecidas com ☆.</li>
+    <li><b>O imortal:</b> três pontos de Proficiência (um numa afinidade), Lâmina Vinculada 1 grátis.</li>
+    <li><b>Méritos:</b> 7 pontos, mais 3 só para Estilos de Luta; vínculo com o mestre (±2) e com outro personagem (±1).</li>
+    <li><b>Vantagens:</b> a ficha calcula sozinha.</li>
+  </ol>
+  <p class="hint">Depois de gastar Experiência os números passam do orçamento; use esta aba só na criação.</p>
+</div>
+
+<!-- ================= ROLL TEMPLATE ================= -->
+<rolltemplate class="sheet-rolltemplate-h25">
+  <div class="t">
+    <div class="tt">{{name}}<span>{{title}}</span></div>
+    {{#pool}}<div class="tp">{{computed::pool}}</div>{{/pool}}
+    {{#dice}}<div class="td">{{computed::dice}}</div>{{/dice}}
+    {{#res}}<div class="tr r{{computed::rc}}">{{computed::res}}</div>{{/res}}
+    {{#dmg}}<div class="tx">{{computed::dmg}}</div>{{/dmg}}
+    {{#flags}}<div class="tf">{{computed::flags}}</div>{{/flags}}
+    {{#desp}}<div class="tq">{{computed::desp}}</div>{{/desp}}
+    {{#desc}}<div class="tdesc">{{desc}}</div>{{/desc}}
+    {{#truques}}<div class="ttr">{{truques}}</div>{{/truques}}
+  </div>
+</rolltemplate>
+
+<script type="text/worker">
+"use strict";
+// ================= DADOS DO SISTEMA =================
+const ATTRS = [
+  ["inteligencia","Inteligência"],["raciocinio","Raciocínio"],["determinacao","Determinação"],
+  ["forca","Força"],["destreza","Destreza"],["vigor","Vigor"],
+  ["presenca","Presença"],["manipulacao","Manipulação"],["autocontrole","Autocontrole"]
+];
+const SKILLS = {
+  mental: [["erudicao","Erudição"],["informatica","Informática"],["oficios","Ofícios"],["investigacao","Investigação"],
+           ["medicina","Medicina"],["ocultismo","Ocultismo"],["politica","Política"],["ciencias","Ciências"]],
+  fisica: [["esportes","Esportes"],["briga","Briga"],["conducao","Condução"],["armas_fogo","Armas de Fogo"],
+           ["furto","Furto"],["furtividade","Furtividade"],["sobrevivencia","Sobrevivência"],["armas_brancas","Armas Brancas"]],
+  social: [["trato_animais","Trato com Animais"],["empatia","Empatia"],["expressao","Expressão"],["intimidacao","Intimidação"],
+           ["persuasao","Persuasão"],["socializacao","Socialização"],["manha","Manha"],["labia","Lábia"]]
+};
+const SKILL_LIST = [].concat(SKILLS.mental, SKILLS.fisica, SKILLS.social);
+const SKILL_GROUP = {};
+Object.keys(SKILLS).forEach(g => SKILLS[g].forEach(s => { SKILL_GROUP[s[0]] = g; }));
+const NAME = {};
+ATTRS.concat(SKILL_LIST).forEach(a => { NAME[a[0]] = a[1]; });
+const PHYS_ATTRS = ["forca","destreza","vigor"];
+const MAX_DICE = 30;
+const RETORNO = ["1d10 horas","1d10 horas","1 hora","1 hora","10 minutos","10 minutos","1 minuto","1 minuto","1d10 turnos","1d10 turnos"];
+const BASE_ATTRS = ["mod_global","usar_fdv","usar_esp","usar_rotina","again","em_duelo","whisper","fdv","agitacao",
+  "quickening","dano_c","dano_l","dano_a","vitalidade","st_sangrando","st_garganta","character_name",
+  "determinacao","autocontrole","raciocinio","ocultismo"];
+
+const int = v => parseInt(v, 10) || 0;
+
+// ================= LÓGICA PURA DOS DADOS (testável) =================
+// chains: lista de cadeias de um dado já explodidas (ex.: [10,4] = um 10 que rerrolou 4)
+// opts: {pool, agit, rote, roteChains, again}
+function evalPool(chains, opts) {
+  const out = { chance: false, successes: 0, dramatic: false, exceptional: false,
+                qTen: false, qOne: false, used: [] };
+  let pool = opts.pool;
+  const agit = Math.max(0, opts.agit);
+  if (pool <= 0) {
+    // dado de sorte: um só dado, sempre de Quickening, só o 10 vale, sem explosão
+    const v = chains[0][0];
+    out.chance = true;
+    out.successes = v === 10 ? 1 : 0;
+    out.dramatic = v === 1;
+    // para imortais o dado de sorte é sempre de Quickening; mortais (Agitação 0) não têm dados de Quickening
+    const q = agit > 0;
+    out.qTen = q && v === 10; out.qOne = q && v === 1;
+    out.used.push({ vals: [v], q, rr: false });
+    return out;
+  }
+  pool = Math.min(pool, MAX_DICE);
+  const nQ = Math.min(agit, pool);
+  for (let i = 0; i < pool; i++) {
+    let vals = chains[i].slice();
+    let rr = false;
+    if (opts.rote && vals[0] < 8) { vals = opts.roteChains[i].slice(); rr = true; }
+    const q = i < nQ;
+    const s = vals.filter(v => v >= 8).length;
+    out.successes += s;
+    if (q) { if (vals.indexOf(10) >= 0) out.qTen = true; if (vals.indexOf(1) >= 0) out.qOne = true; }
+    out.used.push({ vals, q, rr });
+  }
+  out.exceptional = out.successes >= 5;
+  return out;
+}
+
+function fmtDice(used) {
+  const norm = [], qd = [];
+  used.forEach(d => {
+    const t = (d.rr ? "↺" : "") + d.vals.map(v => v >= 8 ? "<" + v + ">" : String(v)).join("→");
+    (d.q ? qd : norm).push(t);
+  });
+  let s = norm.join(" ");
+  if (qd.length) s += (s ? "  ┃  " : "") + "Quickening: " + qd.join(" ");
+  return s;
+}
+
+// kind: "normal" | "prof" | "localizar" | "ataque"
+function resultText(r, kind) {
+  let res, rc;
+  if (r.successes === 0) {
+    res = r.dramatic ? "FALHA DRAMÁTICA" : "Falha";
+    rc = r.dramatic ? "dram" : "fail";
+  } else if (r.exceptional) { res = "SUCESSO EXCEPCIONAL · " + r.successes + " sucessos"; rc = "exc"; }
+  else { res = "Sucesso · " + r.successes + (r.successes === 1 ? " sucesso" : " sucessos"); rc = "ok"; }
+  if (r.chance) res = "Dado de sorte · " + res;
+  const flags = [];
+  if (r.successes > 0 && r.qTen && (kind === "prof" || kind === "localizar" || r.exceptional))
+    flags.push("⚡ TRANSBORDO: o poder vaza. Diante de testemunhas: Condição Exposto e +1 de Exposição.");
+  if (r.successes === 0 && r.qOne)
+    flags.push("☠ Dado de Quickening mostrou 1: se a rolagem importa, Compulsão (Ânsia, Eco, Descarga ou Soberba).");
+  if (r.exceptional) flags.push("Condição Inspirado (ou outra benéfica). Truques de 2 e 3 sucessos liberados.");
+  if (r.successes === 0 && !r.dramatic) flags.push("Pode virar falha dramática e ganhar uma Batida.");
+  return { res, rc, flags: flags.join("\n") };
+}
+
+// Teste de Despertar: n dados à parte; 1–5 sobe a Agitação; com Agitação 5 rola Determinação + Autocontrole
+function evalDespertar(vals, agit, wpChain) {
+  let a = agit; const lines = []; let compulsao = false;
+  vals.forEach(v => {
+    if (a >= 5) {
+      const s = wpChain ? wpChain.filter(x => x >= 8).length : 0;
+      if (s === 0) { compulsao = true; lines.push("Agitação 5 · Determinação + Autocontrole falhou: o poder funciona e começa uma Compulsão"); }
+      else lines.push("Agitação 5 · Determinação + Autocontrole: " + s + " sucesso(s), a Quickening se contém");
+    } else if (v <= 5) { a += 1; lines.push("Despertar " + v + ": a Agitação sobe para " + a); }
+    else lines.push("Despertar " + v + ": nada muda");
+  });
+  return { agit: a, text: lines.join("\n"), compulsao };
+}
+
+function woundPenalty(c, l, a, max) {
+  const tot = c + l + a;
+  if (tot >= max) return 3;
+  if (tot >= max - 1) return 2;
+  if (tot >= max - 2) return 1;
+  return 0;
+}
+
+function addDamage(st, type, max) {
+  const s = { c: st.c, l: st.l, a: st.a };
+  if (s.c + s.l + s.a < max) { s[type] += 1; return s; }
+  // trilha cheia: o dano novo agrava o dano mais leve
+  if (s.c > 0) { s.c -= 1; if (type === "a") s.a += 1; else s.l += 1; }
+  else if (s.l > 0) { s.l -= 1; s.a += 1; }
+  return s;
+}
+
+function healOne(st) {
+  const s = { c: st.c, l: st.l, a: st.a };
+  if (s.c > 0) s.c -= 1; else if (s.l > 0) s.l -= 1; else if (s.a > 0) s.a -= 1;
+  return s;
+}
+
+// ================= ASSISTENTE DE CRIAÇÃO (Nascido de Novo) =================
+const PACOTE_CRIACAO = { jovem: { a: 0, p: 0, m: 0, e: 0 }, veterano: { a: 0, p: 3, m: 3, e: 1 },
+  anciao: { a: 1, p: 6, m: 6, e: 2 }, antigo: { a: 2, p: 9, m: 9, e: 3 } };
+const GRUPO_LETRA = { m: "mental", f: "fisica", s: "social" };
+const ATTR_GRUPO = { m: ["inteligencia", "raciocinio", "determinacao"], f: ["forca", "destreza", "vigor"], s: ["presenca", "manipulacao", "autocontrole"] };
+const NOME_GRUPO = { m: "Mentais", f: "Físicos", s: "Sociais" };
+// d: {valores, prio_attr, prio_per, pacote, especializacoes, meritos, estilos, lamina, profs:[{caminho,nivel}], quickening}
+function auditarCriacao(d) {
+  const pac = PACOTE_CRIACAO[d.pacote] || PACOTE_CRIACAO.jovem, v = k => int(d.valores[k]);
+  const pa = /^[mfs]{3}$/.test(d.prio_attr || "") ? d.prio_attr : "mfs", pp = /^[mfs]{3}$/.test(d.prio_per || "") ? d.prio_per : "mfs";
+  const prob = [], linhas = [];
+  // Atributos 5/4/3, mais os pontos de Atributo da idade em qualquer grupo
+  let totA = 0; const ga = {};
+  "mfs".split("").forEach(g => { ga[g] = ATTR_GRUPO[g].reduce((s, k) => s + Math.max(0, v(k) - 1), 0); totA += ga[g]; });
+  pa.split("").forEach((g, i) => { if (ga[g] < [5, 4, 3][i]) prob.push(NOME_GRUPO[g] + ": " + ga[g] + " pontos de Atributo, o mínimo pela prioridade é " + [5, 4, 3][i]); });
+  if (totA !== 12 + pac.a) prob.push("Atributos: " + totA + " pontos gastos, o orçamento é " + (12 + pac.a));
+  ATTRS.forEach(([k, n]) => { if (v(k) > 5) prob.push(n + " acima de 5 na criação"); });
+  linhas.push("Atributos: " + pa.split("").map(g => NOME_GRUPO[g] + " " + ga[g]).join(" · ") + " = " + totA + " de " + (12 + pac.a));
+  // Perícias 11/7/4 + 2 do Caminho + 1 da Origem + 1 da Era + os da idade
+  let totP = 0; const gp = {};
+  "mfs".split("").forEach(g => { gp[g] = SKILLS[GRUPO_LETRA[g]].reduce((s, [k]) => s + v(k), 0); totP += gp[g]; });
+  const orcP = 22 + 4 + pac.p;
+  pp.split("").forEach((g, i) => { if (gp[g] < [11, 7, 4][i]) prob.push("Perícias " + NOME_GRUPO[g].toLowerCase() + ": " + gp[g] + ", o mínimo pela prioridade é " + [11, 7, 4][i]); });
+  if (totP !== orcP) prob.push("Perícias: " + totP + " pontos, o orçamento é " + orcP + " (22 + 2 do Caminho + 1 da Origem + 1 da Era" + (pac.p ? " + " + pac.p + " da idade" : "") + ")");
+  SKILL_LIST.forEach(([k, n]) => { if (v(k) > 5) prob.push(n + " acima de 5 na criação"); });
+  linhas.push("Perícias: " + pp.split("").map(g => NOME_GRUPO[g] + " " + gp[g]).join(" · ") + " = " + totP + " de " + orcP);
+  const orcE = 3 + pac.e;
+  if (d.especializacoes !== orcE) prob.push("Especializações: " + d.especializacoes + ", o esperado é " + orcE);
+  linhas.push("Especializações: " + d.especializacoes + " de " + orcE);
+  // Méritos: 7 + idade + 2 do Caminho + 1 da Origem + 1 da Era + 1 da Lâmina + 3 de Estilo
+  const orcM = 7 + pac.m + 2 + 1 + 1 + 1 + 3, totM = d.meritos + d.estilos + d.lamina;
+  if (totM !== orcM) prob.push("Méritos: " + totM + " pontos (Méritos " + d.meritos + " + Estilos " + d.estilos + " + Lâmina " + d.lamina + "), o orçamento é " + orcM);
+  linhas.push("Méritos: " + totM + " de " + orcM + " (7" + (pac.m ? " + " + pac.m + " da idade" : "") + " + 2 Caminho + 1 Origem + 1 Era + 1 Lâmina + 3 Estilo)");
+  // Proficiências: 3 pontos, nenhum caminho acima da Quickening
+  const totPr = d.profs.reduce((s, p) => s + int(p.nivel), 0);
+  if (totPr !== 3) prob.push("Proficiências: " + totPr + " pontos, o esperado na criação é 3");
+  d.profs.forEach(p => { if (int(p.nivel) > d.quickening) prob.push((p.caminho || "Proficiência") + " " + p.nivel + " acima da Quickening " + d.quickening); });
+  linhas.push("Proficiências: " + totPr + " de 3");
+  return { ok: prob.length === 0, linhas, problemas: prob };
+}
+function contarEspecializacoes(valores) {
+  return SKILL_LIST.reduce((s, [k]) => s + String(valores[k + "_esp"] || "").split(/[,;]/).filter(x => x.trim()).length, 0);
+}
+
+// ================= EXPORTA PARA TESTES =================
+if (typeof module !== "undefined") {
+  module.exports = { evalPool, fmtDice, resultText, evalDespertar, woundPenalty, addDamage, healOne, auditarCriacao, contarEspecializacoes, ATTRS, SKILLS, SKILL_LIST };
+}
+if (typeof on === "undefined") { /* fora do Roll20: só a lógica */ } else {
+
+// ================= DERIVADOS =================
+const DERIV = ["raciocinio","destreza","esportes","armas_brancas","combate_defensivo","autocontrole","forca",
+  "determinacao","vigor","tamanho","vit_bonus","ini_bonus","def_bonus","quickening","dano_c","dano_l","dano_a","batidas","xp","fdv","fdv_max"];
+on("sheet:opened " + DERIV.map(a => "change:" + a).join(" "), ev => {
+  getAttrs(DERIV, v => {
+    const g = k => int(v[k]);
+    const tam = v.tamanho === undefined || v.tamanho === "" ? 5 : g("tamanho");
+    const vit = Math.max(1, g("vigor") + tam + g("vit_bonus"));
+    const def = Math.min(g("raciocinio"), g("destreza")) + g("esportes") + g("def_bonus");
+    const defA = Math.min(g("raciocinio"), g("destreza")) + (g("combate_defensivo") ? g("armas_brancas") : g("esportes")) + g("def_bonus");
+    const q = Math.max(1, g("quickening"));
+    const pen = woundPenalty(g("dano_c"), g("dano_l"), g("dano_a"), vit);
+    const tot = g("dano_c") + g("dano_l") + g("dano_a");
+    const fdvMax = g("determinacao") + g("autocontrole");
+    const out = {
+      vitalidade: vit, defesa: def, defesa_armado: Math.max(def, defA),
+      iniciativa: g("destreza") + g("autocontrole") + g("ini_bonus"), deslocamento: g("forca") + g("destreza") + 5,
+      fdv_max: fdvMax, pen_ferimento: -pen, qk_high: q >= 6 ? 1 : 0,
+      retorno: RETORNO[q - 1], rerrolagens: q >= 9 ? 2 : (q >= 6 ? 1 : 0),
+      desespero: tot >= vit ? 2 : (tot >= vit - 2 && tot > 0 ? 1 : 0),
+      // para a barra do token (o Mod do Narrador liga bar1 a vit_restante e bar2 a agitacao)
+      vit_restante: Math.max(0, vit - tot), vit_restante_max: vit, agitacao_max: 5
+    };
+    // se a FdV atual estava cheia, acompanha o máximo
+    if (ev && (ev.sourceAttribute === "determinacao" || ev.sourceAttribute === "autocontrole") && g("fdv") === g("fdv_max")) out.fdv = fdvMax;
+    // Batidas → Experiência
+    if (g("batidas") >= 5) { out.xp = g("xp") + Math.floor(g("batidas") / 5); out.batidas = g("batidas") % 5; }
+    // quadrados de Vitalidade
+    const marks = [];
+    for (let i = 0; i < g("dano_a"); i++) marks.push(3);
+    for (let i = 0; i < g("dano_l"); i++) marks.push(2);
+    for (let i = 0; i < g("dano_c"); i++) marks.push(1);
+    for (let i = 1; i <= 15; i++) out["hb" + i] = i > vit ? -1 : (marks[i - 1] || 0);
+    setAttrs(out, { silent: true });
+  });
+});
+
+on("change:pacote", ev => {
+  if (ev.sourceType !== "player") return;
+  const t = { jovem: [1, 7], veterano: [2, 7], anciao: [3, 6], antigo: [4, 5] }[ev.newValue] || [1, 7];
+  setAttrs({ quickening: t[0], humanidade: t[1] });
+});
+
+// abas
+["ficha","combate","quickening","historia","criacao"].forEach(a => on("clicked:aba_" + a, () => setAttrs({ aba: a })));
+
+// dano e cura
+["c","l","a"].forEach(t => on("clicked:dano_" + t, () => changeDamage(s => addDamage(s, t, s.max))));
+on("clicked:cura", () => changeDamage(healOne));
+function changeDamage(fn) {
+  getAttrs(["dano_c","dano_l","dano_a","vitalidade"], v => {
+    const s = fn({ c: int(v.dano_c), l: int(v.dano_l), a: int(v.dano_a), max: int(v.vitalidade) || 7 });
+    setAttrs({ dano_c: s.c, dano_l: s.l, dano_a: s.a });
+  });
+}
+
+on("clicked:acalmar", () => getAttrs(["agitacao"], v => setAttrs({ agitacao: Math.max(0, int(v.agitacao) - 1) })));
+
+// ================= ROLAGEM =================
+function againExpr(a) { a = int(a); return a === 9 ? "!>9" : a === 8 ? "!>8" : a === 0 ? "" : "!"; }
+function diceFields(prefix, n, again) {
+  let s = ""; for (let i = 1; i <= n; i++) s += " {{" + prefix + i + "=[[1d10" + again + "]]}}"; return s;
+}
+function chainsFrom(results, prefix, n) {
+  const c = [];
+  for (let i = 1; i <= n; i++) {
+    const r = results[prefix + i];
+    let vals = r && r.dice ? r.dice.slice() : [];
+    if (!vals.length && r && r.rolls && r.rolls[0] && r.rolls[0].results) vals = r.rolls[0].results.map(x => x.v);
+    if (!vals.length) vals = [1];
+    c.push(vals);
+  }
+  return c;
+}
+
+// spec = {title, parts:[[rótulo, valor]], kind, favored:bool, physical:bool, defQuery, extraQuery, desp:n, dmg:n, again}
+function doRoll(spec) {
+  getAttrs(BASE_ATTRS.concat(spec.needAttrs || []), v => {
+    const g = k => int(v[k]);
+    const again = spec.again !== undefined ? spec.again : v.again;
+    const ax = againExpr(again);
+    const parts = spec.parts(v).slice();
+    // ferimentos e desespero
+    const vit = g("vitalidade") || 7;
+    const tot = g("dano_c") + g("dano_l") + g("dano_a");
+    let pen = woundPenalty(g("dano_c"), g("dano_l"), g("dano_a"), vit);
+    if (spec.favored && tot >= vit - 2 && tot > 0) { pen = 0; if (tot >= vit) parts.push(["Desespero", 2]); }
+    if (pen) parts.push(["Ferimentos", -pen]);
+    if (g("st_sangrando")) parts.push(["Sangrando", -1]);
+    if (g("st_garganta") && spec.physical) parts.push(["Garganta Cortada", -2]);
+    if (g("usar_esp")) parts.push(["Especialização", 1]);
+    if (g("mod_global")) parts.push(["Modificador", g("mod_global")]);
+    const useWp = g("usar_fdv") && g("fdv") > 0;
+    if (useWp && !spec.noWpDice) parts.push(["Força de Vontade", 3]);
+    const rote = !!g("usar_rotina");
+    const nDesp = spec.desp || 0;
+    if (nDesp && g("em_duelo")) {
+      startRoll("&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=" + spec.title + "}} {{desc=Em duelo a Quickening fica presa: nenhuma Proficiência nem Teste de Despertar até o fim da luta.}}", r => finishRoll(r.rollId));
+      return;
+    }
+    let q = "&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=" + spec.title + "}}"
+      + " {{pool=[[0]]}}"
+      + " {{dice=[[0]]}} {{res=[[0]]}} {{rc=[[0]]}} {{flags=[[0]]}}"
+      + (spec.queries || "") + diceFields("d", MAX_DICE, ax) + (rote ? diceFields("r", MAX_DICE, ax) : "");
+    if (spec.dmg !== undefined) q += " {{dmg=[[0]]}}";
+    if (nDesp) q += " {{desp=[[0]]}}" + diceFields("w", nDesp, "") + " {{wp=[[" + Math.max(1, g("determinacao") + g("autocontrole")) + "d10!]]}}";
+    if (spec.desc) q += " {{desc=" + spec.desc + "}}";
+    if (spec.extra) q += spec.extra;
+    startRoll((v.whisper || "") + q, res => {
+      const R = res.results;
+      let pool = parts.reduce((s, p) => s + p[1], 0);
+      if (spec.queryMods) spec.queryMods.forEach(k => { pool -= R[k] ? R[k].result : 0; });
+      const r = evalPool(chainsFrom(R, "d", MAX_DICE),
+        { pool, agit: g("agitacao"), rote, roteChains: rote ? chainsFrom(R, "r", MAX_DICE) : null });
+      const t = resultText(r, spec.kind);
+      const comp = { pool: poolText(parts) + (spec.queryMods ? "" : " = " + Math.max(pool, 0)), dice: (spec.queryMods ? spec.queryMods.filter(k => R[k] && R[k].result).map(k => spec.queryLabel[k] + " −" + R[k].result).join(", ") + (spec.queryMods.some(k => R[k] && R[k].result) ? " → " : "") : "") + "parada " + Math.max(pool, 0) + (r.chance ? " (dado de sorte)" : "") + ":  " + fmtDice(r.used),
+        res: t.res, rc: t.rc, flags: t.flags };
+      const upd = {};
+      if (spec.dmg !== undefined) comp.dmg = r.successes > 0 ? "Dano: " + r.successes + " sucessos + " + spec.dmg + " da arma = " + (r.successes + spec.dmg) + " (menos o que for gasto em Truques)" : "Nenhum dano.";
+      if (nDesp) {
+        const w = []; for (let i = 1; i <= nDesp; i++) w.push(R["w" + i] ? R["w" + i].result : 10);
+        const d = evalDespertar(w, g("agitacao"), R.wp ? (R.wp.dice || []) : []);
+        comp.desp = d.text + (g("quickening") >= 6 ? "\n(Quickening " + g("quickening") + ": pode rerrolar " + (g("quickening") >= 9 ? 2 : 1) + " Teste de Despertar por cena)" : "");
+        upd.agitacao = Math.min(5, d.agit);
+      }
+      finishRoll(res.rollId, comp);
+      if (useWp) upd.fdv = g("fdv") - 1;
+      if (g("usar_fdv")) upd.usar_fdv = 0;
+      if (g("usar_esp")) upd.usar_esp = 0;
+      if (rote) upd.usar_rotina = 0;
+      if (Object.keys(upd).length) setAttrs(upd);
+    });
+  });
+}
+
+const ATTR_QUERY = "?{Atributo|" + ATTRS.map((a, i) => a[1] + "," + (i + 1)).join("|") + "}";
+const ATTR_QUERY_2 = "?{Somar|só o Atributo,0|" + ATTRS.map((a, i) => a[1] + "," + (i + 1)).join("|") + "}";
+
+// Rolagem de Perícia: pergunta o Atributo
+SKILL_LIST.forEach(([id, label]) => {
+  on("clicked:r_" + id, () => {
+    getAttrs(ATTRS.map(a => a[0]).concat([id, id + "_fav"]), pre => {
+      rollWithAttrQuery({ title: label, skill: id, label, favored: int(pre[id + "_fav"]) === 1, pre });
+    });
+  });
+});
+
+function rollWithAttrQuery(o) {
+  const sk = int(o.pre[o.skill]);
+  const unskilled = sk === 0 ? (SKILL_GROUP[o.skill] === "mental" ? -3 : -1) : 0;
+  doRoll({
+    title: o.title, kind: "normal", favored: o.favored, physical: SKILL_GROUP[o.skill] === "fisica",
+    queries: " {{ai=[[" + ATTR_QUERY + "]]}}",
+    needAttrs: [],
+    parts: () => [],
+    attrIndexKey: "ai",
+    skillVal: sk, unskilled, pre: o.pre
+  });
+}
+
+// Atributo puro (ex.: Determinação + Autocontrole): pergunta o segundo atributo
+ATTRS.forEach(([id, label]) => {
+  on("clicked:r_" + id, () => {
+    getAttrs(ATTRS.map(a => a[0]), pre => doRoll({
+      title: label, kind: "normal", physical: PHYS_ATTRS.indexOf(id) >= 0,
+      queries: " {{ai=[[" + ATTR_QUERY_2 + "]]}}", parts: () => [[label, int(pre[id])]],
+      attrIndexKey: "ai", secondAttr: true, pre
+    }));
+  });
+});
+
+// Rolagens com query de Atributo: o Atributo só é conhecido depois que os dados voltam,
+// então rolamos 30 dados fixos e o worker usa os primeiros N (estatisticamente igual a rolar N).
+const _doRoll = doRoll;
+doRoll = function (spec) {
+  if (!spec.attrIndexKey) return _doRoll(spec);
+  const pre = spec.pre;
+  const skillPart = spec.skillVal !== undefined ? [[NAME[spec.skill || ""] || spec.title, spec.skillVal]] : [];
+  if (spec.unskilled) skillPart.push(["Sem treino", spec.unskilled]);
+  const baseParts = spec.parts().concat(skillPart);
+  const wrapped = Object.assign({}, spec, {
+    parts: () => baseParts,
+    attrResolve: (R) => {
+      const i = R[spec.attrIndexKey] ? R[spec.attrIndexKey].result : 0;
+      if (!i) return null;
+      const a = ATTRS[i - 1];
+      return [a[1], int(pre[a[0]]), PHYS_ATTRS.indexOf(a[0]) >= 0];
+    }
+  });
+  delete wrapped.attrIndexKey;
+  return _doRollAttr(wrapped);
+};
+
+// Versão do doRoll que resolve o atributo escolhido na query depois que os dados voltam
+function _doRollAttr(spec) {
+  getAttrs(BASE_ATTRS, v => {
+    const g = k => int(v[k]);
+    const ax = againExpr(v.again);
+    const parts = spec.parts().slice();
+    const rote = !!g("usar_rotina");
+    const useWp = g("usar_fdv") && g("fdv") > 0;
+    let q = "&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=" + spec.title + "}}"
+      + " {{pool=[[0]]}} {{dice=[[0]]}} {{res=[[0]]}} {{rc=[[0]]}} {{flags=[[0]]}}" + spec.queries
+      + diceFields("d", MAX_DICE, ax) + (rote ? diceFields("r", MAX_DICE, ax) : "");
+    startRoll((v.whisper || "") + q, res => {
+      const R = res.results;
+      const at = spec.attrResolve(R);
+      const all = (at ? [[at[0], at[1]]] : []).concat(parts);
+      const physical = spec.physical || (at && at[2]);
+      const vit = g("vitalidade") || 7;
+      const tot = g("dano_c") + g("dano_l") + g("dano_a");
+      let pen = woundPenalty(g("dano_c"), g("dano_l"), g("dano_a"), vit);
+      if (spec.favored && tot >= vit - 2 && tot > 0) { pen = 0; if (tot >= vit) all.push(["Desespero", 2]); }
+      if (pen) all.push(["Ferimentos", -pen]);
+      if (g("st_sangrando")) all.push(["Sangrando", -1]);
+      if (g("st_garganta") && physical) all.push(["Garganta Cortada", -2]);
+      if (g("usar_esp")) all.push(["Especialização", 1]);
+      if (g("mod_global")) all.push(["Modificador", g("mod_global")]);
+      if (useWp) all.push(["Força de Vontade", 3]);
+      const pool = all.reduce((s, p) => s + p[1], 0);
+      const r = evalPool(chainsFrom(R, "d", MAX_DICE),
+        { pool, agit: g("agitacao"), rote, roteChains: rote ? chainsFrom(R, "r", MAX_DICE) : null });
+      const t = resultText(r, "normal");
+      finishRoll(res.rollId, {
+        pool: poolText(all) + " = " + Math.max(pool, 0) + (r.chance ? " (dado de sorte)" : ""),
+        dice: fmtDice(r.used), res: t.res, rc: t.rc, flags: t.flags
+      });
+      const upd = {};
+      if (useWp) upd.fdv = g("fdv") - 1;
+      if (g("usar_fdv")) upd.usar_fdv = 0;
+      if (g("usar_esp")) upd.usar_esp = 0;
+      if (rote) upd.usar_rotina = 0;
+      if (Object.keys(upd).length) setAttrs(upd);
+    });
+  });
+}
+function poolText(parts) {
+  return parts.map((p, i) => (i === 0 ? "" : (p[1] >= 0 ? " + " : " − ")) + p[0] + " " + Math.abs(p[1])).join("");
+}
+
+// ================= ATAQUE =================
+on("clicked:repeating_armas:atacar", ev => {
+  const row = ev.sourceAttribute.replace(/_atacar$/, "").replace(/^(repeating_armas_[^_]+).*$/, "$1");
+  const f = ["nome","dano","atrib","pericia","again","decapita","for"].map(k => row + "_" + k);
+  getAttrs(f.concat(["forca","destreza","esportes","briga","armas_brancas","armas_fogo",
+                     "armas_brancas_fav","briga_fav","armas_fogo_fav","esportes_fav"]), v => {
+    const gv = k => v[row + "_" + k];
+    const atrib = gv("atrib") || "forca", per = gv("pericia") || "armas_brancas";
+    const parts = [[NAME[atrib], int(v[atrib])], [NAME[per], int(v[per])]];
+    if (int(v[per]) === 0) parts.push(["Sem treino", -1]);
+    if (int(v.forca) < int(gv("for"))) parts.push(["Força insuficiente", -1]);
+    const ranged = per === "armas_fogo";
+    const queries = (ranged ? "" : " {{def=[[?{Defesa do alvo|0}]]}}") + " {{alvo=[[?{Alvo Específico|nenhum,0|tronco,1|braço ou perna,2|cabeça / pescoço / coração,3|mão,4|olho,5}]]}}";
+    const qm = ranged ? ["alvo"] : ["def", "alvo"];
+    doRoll({
+      title: (gv("nome") || "Ataque") + (int(gv("decapita")) ? " ⚔" : ""), kind: "ataque",
+      favored: int(v[per + "_fav"]) === 1, physical: true, again: gv("again") || 10,
+      parts: () => parts, queries, queryMods: qm, queryLabel: { def: "Defesa", alvo: "Alvo" },
+      dmg: int(gv("dano")),
+      // botão para o baralho de Truques do Mod do Narrador (sem o Mod, o clique não faz nada)
+      extra: " {{truques=[Cartas de Truques](!h25t)}}",
+      desc: ranged ? "A Defesa não se aplica a armas de fogo e arcos (só à distância de um braço)." : undefined
+    });
+  });
+});
+
+on("clicked:iniciativa", () => {
+  getAttrs(["iniciativa","character_name"], v => {
+    getSectionIDs("repeating_armas", ids => {
+      const opts = ["desarmado,0"];
+      const keys = [];
+      ids.forEach(id => { keys.push("repeating_armas_" + id + "_nome", "repeating_armas_" + id + "_inic"); });
+      getAttrs(keys, w => {
+        ids.forEach(id => {
+          const n = (w["repeating_armas_" + id + "_nome"] || "arma").replace(/[|,}]/g, " ");
+          opts.push(n + "," + int(w["repeating_armas_" + id + "_inic"]));
+        });
+        const q = opts.length > 1 ? "?{Arma na mão|" + opts.join("|") + "}" : "0";
+        startRoll("&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=Iniciativa}} {{pool=1d10 + Iniciativa " + int(v.iniciativa) + " + arma}} {{res=[[1d10 + " + int(v.iniciativa) + " + (" + q + ") &{tracker}]]}} {{rc=[[0]]}}",
+          r => finishRoll(r.rollId, { rc: "ok", res: "Iniciativa " + r.results.res.result }));
+      });
+    });
+  });
+});
+
+// ================= QUICKENING =================
+on("clicked:despertar", () => {
+  getAttrs(BASE_ATTRS, v => {
+    const g = k => int(v[k]);
+    if (g("em_duelo")) {
+      startRoll("&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=Teste de Despertar}} {{desc=Em duelo a Quickening fica presa: nenhum Teste de Despertar até o fim da luta.}}", r => finishRoll(r.rollId));
+      return;
+    }
+    startRoll((v.whisper || "") + "&{template:h25} {{name=" + (v.character_name || "") + "}} {{title=Teste de Despertar}} {{n=[[?{Quantos testes?|1|2|3}]]}} {{desp=[[0]]}}"
+      + diceFields("w", 3, "") + " {{wp=[[" + Math.max(1, g("determinacao") + g("autocontrole")) + "d10!]]}}", res => {
+      const R = res.results; const n = Math.min(3, Math.max(1, R.n.result));
+      const w = []; for (let i = 1; i <= n; i++) w.push(R["w" + i].result);
+      const d = evalDespertar(w, g("agitacao"), R.wp.dice || []);
+      finishRoll(res.rollId, { desp: d.text + (g("quickening") >= 6 ? "\n(pode rerrolar " + (g("quickening") >= 9 ? 2 : 1) + " por cena)" : "") });
+      setAttrs({ agitacao: Math.min(5, d.agit) });
+    });
+  });
+});
+
+on("clicked:localizar", () => {
+  doRoll({
+    title: "Localizar pelo Pressentimento", kind: "localizar", desp: 1,
+    needAttrs: ["raciocinio","ocultismo","quickening"],
+    parts: v => [["Raciocínio", int(v.raciocinio)], ["Ocultismo", int(v.ocultismo)], ["Quickening", Math.max(1, int(v.quickening))]]
+      .concat(int(v.ocultismo) === 0 ? [["Sem treino", -3]] : []),
+    desc: "Disputada contra Autocontrole + Quickening do alvo. Sucesso: direção, distância e se a Quickening dele é menor, parecida ou maior. Excepcional: reconhece quem já encontrou."
+  });
+});
+
+on("clicked:repeating_proficiencias:ativar", ev => {
+  const row = ev.sourceAttribute.replace(/^(repeating_proficiencias_[^_]+).*$/, "$1");
+  const f = ["caminho","nivel","poder","atrib","pericia","custo","efeito"].map(k => row + "_" + k);
+  getAttrs(f.concat(ATTRS.map(a => a[0]), SKILL_LIST.map(s => s[0])), v => {
+    const gv = k => v[row + "_" + k];
+    const at = gv("atrib") || "raciocinio", per = gv("pericia") || "";
+    const parts = [[NAME[at], int(v[at])]];
+    if (per) { parts.push([NAME[per], int(v[per])]); if (int(v[per]) === 0) parts.push(["Sem treino", SKILL_GROUP[per] === "mental" ? -3 : -1]); }
+    parts.push([(gv("caminho") || "Proficiência"), int(gv("nivel"))]);
+    doRoll({
+      title: (gv("poder") || gv("caminho") || "Proficiência") + " · " + (gv("caminho") || ""), kind: "prof",
+      physical: PHYS_ATTRS.indexOf(at) >= 0, desp: Math.max(0, Math.min(5, int(gv("custo")))),
+      parts: () => parts, desc: gv("efeito") || undefined
+    });
+  });
+});
+
+// ================= ASSISTENTE DE CRIAÇÃO =================
+const CRI_CAMPOS = ATTRS.map(a => a[0]).concat(SKILL_LIST.map(x => x[0]), SKILL_LIST.map(x => x[0] + "_esp"),
+  ["prio_attr", "prio_per", "pacote", "lamina_pontos", "quickening"]);
+const CRI_SECOES = ["meritos", "estilos", "proficiencias"];
+on("sheet:opened " + CRI_CAMPOS.map(k => "change:" + k).join(" ") + " " +
+   CRI_SECOES.map(x => "change:repeating_" + x + " remove:repeating_" + x).join(" "), () => {
+  getSectionIDs("repeating_meritos", im => getSectionIDs("repeating_estilos", ie => getSectionIDs("repeating_proficiencias", ip => {
+    const ks = CRI_CAMPOS.slice();
+    im.forEach(id => ks.push("repeating_meritos_" + id + "_nome", "repeating_meritos_" + id + "_pontos"));
+    ie.forEach(id => ks.push("repeating_estilos_" + id + "_nivel"));
+    ip.forEach(id => ks.push("repeating_proficiencias_" + id + "_caminho", "repeating_proficiencias_" + id + "_nivel"));
+    getAttrs(ks, v => {
+      const r = auditarCriacao({
+        valores: v, prio_attr: v.prio_attr, prio_per: v.prio_per, pacote: v.pacote || "jovem",
+        especializacoes: contarEspecializacoes(v),
+        // a Lâmina Vinculada conta pelo campo próprio; linhas de Mérito com esse nome não somam de novo
+        meritos: im.filter(id => !/^Lâmina Vinculada/i.test(v["repeating_meritos_" + id + "_nome"] || ""))
+                   .reduce((s, id) => s + int(v["repeating_meritos_" + id + "_pontos"]), 0),
+        estilos: ie.reduce((s, id) => s + int(v["repeating_estilos_" + id + "_nivel"]), 0),
+        lamina: v.lamina_pontos === undefined || v.lamina_pontos === "" ? 1 : int(v.lamina_pontos),
+        profs: ip.map(id => ({ caminho: v["repeating_proficiencias_" + id + "_caminho"], nivel: v["repeating_proficiencias_" + id + "_nivel"] })),
+        quickening: Math.max(1, int(v.quickening))
+      });
+      setAttrs({ cri_ok: r.ok ? 1 : 0, cri_resumo: r.linhas.join("\n"),
+        cri_problemas: r.ok ? "Tudo dentro das regras de criação." : r.problemas.map(p => "• " + p).join("\n") }, { silent: true });
+    });
+  })));
+});
+
+} // fim do bloco Roll20
+
+</script>
